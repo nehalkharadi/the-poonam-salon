@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --color-blush: #f5dce5;
+  --color-rose: #c76b91;
+  --color-rosegold: #c69386;
+  --color-charcoal: #262023;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #262023;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #f5dce5;
+  color: #262023;
+}
