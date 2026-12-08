@@ -3,10 +3,13 @@
 @theme inline {
   --font-serif: var(--font-cormorant), Georgia, serif;
   --font-sans: var(--font-jakarta), system-ui, sans-serif;
-  --color-blush: #f5dce5;
-  --color-rose: #c76b91;
-  --color-rosegold: #c69386;
-  --color-charcoal: #262023;
+  --color-plum: #521d3d;
+  --color-plum-dark: #3d142c;
+  --color-blush: #fcf4f2;
+  --color-blush-tint: #f5e5e1;
+  --color-rosegold: #c18879;
+  --color-rosegold-border: #e4c7be;
+  --color-charcoal: #2d1824;
 }
 
 html {
@@ -14,13 +17,13 @@ html {
 }
 
 body {
-  background-color: #ffffff;
-  color: #262023;
+  background-color: #fcf4f2;
+  color: #2d1824;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background-color: #f5dce5;
-  color: #262023;
+  background-color: #f3ddd7;
+  color: #521d3d;
 }

@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import { ImageResponse } from "next/og";
 
 export const alt = "THE POONAM SALON — Bharuch No.01 Professional Salon";
@@ -8,6 +10,10 @@ export const size = {
 export const contentType = "image/png";
 
 export default function OpenGraphImage() {
+  const logoPath = path.join(process.cwd(), "public", "images", "poonam-logo.png");
+  const logoBase64 = fs.readFileSync(logoPath).toString("base64");
+  const logoDataUri = `data:image/png;base64,${logoBase64}`;
+
   return new ImageResponse(
     (
       <div
@@ -16,25 +22,27 @@ export default function OpenGraphImage() {
           width: "100%",
           display: "flex",
           flexDirection: "column",
+          alignItems: "center",
           justifyContent: "space-between",
-          backgroundColor: "#FFFFFF",
-          padding: "64px 72px",
-          border: "18px solid #F5DCE5",
+          backgroundColor: "#FCF4F2",
+          padding: "48px 64px",
+          border: "16px solid #E4C7BE",
         }}
       >
         <div
           style={{
             display: "flex",
+            width: "100%",
             alignItems: "center",
             justifyContent: "space-between",
           }}
         >
           <span
             style={{
-              fontSize: 22,
+              fontSize: 20,
               letterSpacing: "0.22em",
               textTransform: "uppercase",
-              color: "#C76B91",
+              color: "#521D3D",
               fontWeight: 600,
             }}
           >
@@ -42,48 +50,37 @@ export default function OpenGraphImage() {
           </span>
           <span
             style={{
-              fontSize: 20,
+              fontSize: 18,
               letterSpacing: "0.18em",
               textTransform: "uppercase",
-              color: "#C69386",
+              color: "#C18879",
             }}
           >
             Zadeshwar · Bharuch
           </span>
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <h1
-            style={{
-              fontSize: 76,
-              fontWeight: 500,
-              color: "#262023",
-              margin: 0,
-              letterSpacing: "0.06em",
-            }}
-          >
-            THE POONAM SALON
-          </h1>
-          <p
-            style={{
-              fontSize: 34,
-              color: "#55494E",
-              marginTop: 18,
-            }}
-          >
-            Discover Your Beauty, Define Your Style.
-          </p>
-        </div>
+        <img
+          src={logoDataUri}
+          width={560}
+          height={355}
+          alt="THE POONAM SALON Logo"
+          style={{
+            borderRadius: 20,
+            objectFit: "contain",
+          }}
+        />
 
         <div
           style={{
             display: "flex",
+            width: "100%",
             alignItems: "center",
-            justifyContent: "space-between",
-            borderTop: "2px solid #F5DCE5",
-            paddingTop: 24,
-            fontSize: 21,
-            color: "#55494E",
+            justifyContent: "center",
+            borderTop: "2px solid #E4C7BE",
+            paddingTop: 20,
+            fontSize: 20,
+            color: "#521D3D",
           }}
         >
           <span>G-39, Rang Complex INOX, Zadeshwar, Bharuch, Gujarat, India.</span>

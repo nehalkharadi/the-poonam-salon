@@ -72,7 +72,7 @@ export default function RootLayout({ children }) {
 
   return (
     <html lang="en" className={`${cormorant.variable} ${jakarta.variable}`}>
-      <body className="flex min-h-screen flex-col overflow-x-clip bg-white text-[#262023]">
+      <body className="flex min-h-screen flex-col overflow-x-clip bg-[#FCF4F2] text-[#2D1824]">
         <Providers>
           <Navbar />
           <main className="flex-1">{children}</main>

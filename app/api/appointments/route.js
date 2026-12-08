@@ -219,6 +219,7 @@ export async function POST(request) {
       mobileNumber: insertedRow.mobile_number,
       serviceCategory: insertedRow.service_category,
       serviceName: insertedRow.service_name,
+      serviceDuration: trustedService.duration || null,
       servicePrice: insertedRow.service_price,
       appointmentDate: insertedRow.appointment_date,
       appointmentTime: insertedRow.appointment_time,

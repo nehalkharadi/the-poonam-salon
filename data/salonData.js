@@ -172,6 +172,139 @@ export const SERVICE_CATEGORIES = [
       },
     ],
   },
+  {
+    id: "cleanup",
+    title: "CLEANUP",
+    shortDesc:
+      "Refreshing facial cleanups designed to purify pores, brighten dull skin, and restore natural radiance.",
+    image: "/images/service-cleanup.jpg",
+    imageAlt: "Refreshing facial cleanup care setup at THE POONAM SALON",
+    services: [
+      {
+        id: "cleanup-lotus",
+        name: "Lotus",
+        duration: "40 min",
+        price: "₹700",
+        isStarting: false,
+      },
+      {
+        id: "cleanup-whitening",
+        name: "Whitening",
+        duration: "45 min",
+        price: "₹500",
+        isStarting: false,
+      },
+      {
+        id: "cleanup-anti-aging",
+        name: "Anti aging",
+        duration: "50 min",
+        price: "₹800",
+        isStarting: false,
+      },
+      {
+        id: "cleanup-organic",
+        name: "Organic cleanup",
+        duration: "55 min",
+        price: "₹1,000",
+        isStarting: false,
+      },
+      {
+        id: "cleanup-tan-remove-dtan",
+        name: "Tan remove D-tan cleanup",
+        duration: "50 min",
+        price: "₹1,100",
+        isStarting: false,
+      },
+    ],
+  },
+  {
+    id: "lotus-facial",
+    title: "LOTUS FACIAL",
+    shortDesc:
+      "Targeted Lotus facial rituals tailored for hydration, oil balance, luminous glow, and age-defying skin care.",
+    image: "/images/service-lotus-facial.jpg",
+    imageAlt: "Lotus facial treatment suite in blush and white tones",
+    services: [
+      {
+        id: "lotus-hydravital-facial",
+        name: "Hydravital Facial (dry skin)",
+        duration: "60 min",
+        price: "₹1,100",
+        isStarting: false,
+      },
+      {
+        id: "lotus-puravital",
+        name: "Puravital (oily to combination)",
+        duration: "60 min",
+        price: "₹1,100",
+        isStarting: false,
+      },
+      {
+        id: "lotus-glow-derma-facial",
+        name: "Glow derma Facial",
+        duration: "90 min",
+        price: "₹1,800",
+        isStarting: false,
+      },
+      {
+        id: "lotus-instafair-facial",
+        name: "Instafair Facial",
+        duration: "90 min",
+        price: "₹2,100",
+        isStarting: false,
+      },
+      {
+        id: "lotus-gold-sheen-facial",
+        name: "Gold sheen Facial",
+        duration: "100 min",
+        price: "₹2,400",
+        isStarting: false,
+      },
+      {
+        id: "lotus-retinol-vit-c-anti-aging",
+        name: "Retinol + vit-c (Anti aging)",
+        price: "₹3,000",
+        isStarting: false,
+      },
+      {
+        id: "lotus-retinol-vit-c-brightening",
+        name: "Retinol + vit-c (Brightening)",
+        price: "₹2,500",
+        isStarting: false,
+      },
+    ],
+  },
+  {
+    id: "organic-facial",
+    title: "ORGANIC FACIAL",
+    shortDesc:
+      "Botanical-rich organic facials crafted for deep hydration, acne care, and balanced sebum control.",
+    image: "/images/gallery-2.jpg",
+    imageAlt: "Botanical care bottles and studio essentials on white marble at THE POONAM SALON",
+    services: [
+      {
+        id: "organic-hydra-bath",
+        name: "Hydra bath",
+        duration: "105 min",
+        price: "₹3,500",
+        isStarting: false,
+      },
+      {
+        id: "organic-acne-healing",
+        name: "Acne healing",
+        duration: "105 min",
+        price: "₹3,000",
+        isStarting: false,
+      },
+      {
+        id: "organic-sebum-control",
+        name: "Sebum Control",
+        duration: "60 min",
+        price: "₹2,600",
+        isStarting: false,
+      },
+    ],
+  },
 ];
 
 export const ALL_SERVICES = SERVICE_CATEGORIES.flatMap((category) =>

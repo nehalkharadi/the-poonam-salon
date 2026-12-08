@@ -13,7 +13,7 @@ export default function ContactForm() {
   });
 
   const [fieldErrors, setFieldErrors] = useState({});
-  const [status, setStatus] = useState("idle"); // idle | submitting | success | error
+  const [status, setStatus] = useState("idle");
   const [submitError, setSubmitError] = useState("");
   const [submittedData, setSubmittedData] = useState(null);
   const [lastSubmittedKey, setLastSubmittedKey] = useState("");
@@ -109,18 +109,18 @@ export default function ContactForm() {
       <motion.div
         initial={{ opacity: 0, y: 14 }}
         animate={{ opacity: 1, y: 0 }}
-        className="rounded-3xl border border-[#E7C8BF] bg-white p-7 shadow-[0_20px_50px_-28px_rgba(38,32,35,0.16)] sm:p-9"
+        className="rounded-3xl border border-[#E4C7BE] bg-white p-7 shadow-[0_20px_50px_-28px_rgba(82,29,61,0.18)] sm:p-9"
       >
-        <div className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#F5DCE5] text-[#C76B91]">
+        <div className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#F5E5E1] text-[#521D3D]">
           <CheckCircle2 className="h-6 w-6" />
         </div>
-        <p className="mt-5 text-xs font-semibold uppercase tracking-[0.2em] text-[#C76B91]">
+        <p className="mt-5 text-xs font-semibold uppercase tracking-[0.2em] text-[#9E6759]">
           Message Sent
         </p>
-        <h3 className="mt-2 font-serif text-3xl font-medium text-[#262023]">
+        <h3 className="mt-2 font-serif text-3xl font-medium text-[#521D3D]">
           Thank you for reaching out, {submittedData.fullName}.
         </h3>
-        <p className="mt-2.5 text-sm leading-relaxed text-[#574C51]">
+        <p className="mt-2.5 text-sm leading-relaxed text-[#5B4552]">
           Your message regarding <strong>{submittedData.subject}</strong> has
           been received by THE POONAM SALON.
         </p>
@@ -137,7 +137,7 @@ export default function ContactForm() {
               message: "",
             });
           }}
-          className="mt-6 rounded-full border border-[#C76B91] px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#C76B91] transition hover:bg-[#C76B91] hover:text-white"
+          className="mt-6 rounded-full border border-[#521D3D] px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#521D3D] transition hover:bg-[#521D3D] hover:text-[#FCF4F2]"
         >
           Send Another Message
         </button>
@@ -149,25 +149,25 @@ export default function ContactForm() {
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="rounded-3xl border border-[#EED3DD] bg-white p-6 shadow-[0_20px_50px_-28px_rgba(38,32,35,0.16)] sm:p-9"
+      className="rounded-3xl border border-[#E4C7BE] bg-white p-6 shadow-[0_20px_50px_-28px_rgba(82,29,61,0.16)] sm:p-9"
     >
-      <div className="flex items-center justify-between border-b border-[#F3E2E9] pb-5">
+      <div className="flex items-center justify-between border-b border-[#F0DDD7] pb-5">
         <div>
-          <h2 className="font-serif text-2xl font-medium text-[#262023] sm:text-3xl">
+          <h2 className="font-serif text-2xl font-medium text-[#521D3D] sm:text-3xl">
             Send Us a Message
           </h2>
-          <p className="mt-1 text-sm text-[#574C51]">
-            Have a question about our hair services or treatments? Write to us.
+          <p className="mt-1 text-sm text-[#5B4552]">
+            Have a question about our hair or facial services? Write to us.
           </p>
         </div>
-        <Sparkles className="hidden h-6 w-6 text-[#C69386] sm:block" />
+        <Sparkles className="hidden h-6 w-6 text-[#C18879] sm:block" />
       </div>
 
       <div className="mt-6 grid gap-5 sm:grid-cols-2">
         <div>
           <label
             htmlFor="contactFullName"
-            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#4A3F44]"
+            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#521D3D]"
           >
             Full Name *
           </label>
@@ -180,7 +180,7 @@ export default function ContactForm() {
             onChange={handleChange}
             placeholder="Enter your full name"
             aria-invalid={Boolean(fieldErrors.fullName)}
-            className="mt-2 w-full rounded-xl border border-[#E6CCD6] bg-[#FDF8FA] px-4 py-3 text-sm text-[#262023] outline-none transition focus:border-[#C76B91] focus:bg-white focus:ring-2 focus:ring-[#F5DCE5]"
+            className="mt-2 w-full rounded-xl border border-[#E4C7BE] bg-[#FCF4F2] px-4 py-3 text-sm text-[#2D1824] outline-none transition focus:border-[#521D3D] focus:bg-white focus:ring-2 focus:ring-[#F5E5E1]"
           />
           {fieldErrors.fullName && (
             <p className="mt-1.5 text-xs text-red-700">{fieldErrors.fullName}</p>
@@ -190,12 +190,12 @@ export default function ContactForm() {
         <div>
           <label
             htmlFor="contactMobile"
-            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#4A3F44]"
+            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#521D3D]"
           >
             Mobile Number (10-digit Indian) *
           </label>
-          <div className="mt-2 flex overflow-hidden rounded-xl border border-[#E6CCD6] bg-[#FDF8FA] focus-within:border-[#C76B91] focus-within:bg-white focus-within:ring-2 focus-within:ring-[#F5DCE5]">
-            <span className="flex items-center border-r border-[#E6CCD6] bg-[#F5DCE5]/45 px-3.5 text-xs font-semibold text-[#4A3F44]">
+          <div className="mt-2 flex overflow-hidden rounded-xl border border-[#E4C7BE] bg-[#FCF4F2] focus-within:border-[#521D3D] focus-within:bg-white focus-within:ring-2 focus-within:ring-[#F5E5E1]">
+            <span className="flex items-center border-r border-[#E4C7BE] bg-[#F5E5E1] px-3.5 text-xs font-semibold text-[#521D3D]">
               +91
             </span>
             <input
@@ -209,7 +209,7 @@ export default function ContactForm() {
               onChange={handleChange}
               placeholder="9876543210"
               aria-invalid={Boolean(fieldErrors.mobileNumber)}
-              className="w-full bg-transparent px-4 py-3 text-sm text-[#262023] outline-none"
+              className="w-full bg-transparent px-4 py-3 text-sm text-[#2D1824] outline-none"
             />
           </div>
           {fieldErrors.mobileNumber && (
@@ -222,7 +222,7 @@ export default function ContactForm() {
         <div className="sm:col-span-2">
           <label
             htmlFor="contactSubject"
-            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#4A3F44]"
+            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#521D3D]"
           >
             Subject *
           </label>
@@ -236,7 +236,7 @@ export default function ContactForm() {
             onChange={handleChange}
             placeholder="e.g., Hair Treatment Inquiry"
             aria-invalid={Boolean(fieldErrors.subject)}
-            className="mt-2 w-full rounded-xl border border-[#E6CCD6] bg-[#FDF8FA] px-4 py-3 text-sm text-[#262023] outline-none transition focus:border-[#C76B91] focus:bg-white focus:ring-2 focus:ring-[#F5DCE5]"
+            className="mt-2 w-full rounded-xl border border-[#E4C7BE] bg-[#FCF4F2] px-4 py-3 text-sm text-[#2D1824] outline-none transition focus:border-[#521D3D] focus:bg-white focus:ring-2 focus:ring-[#F5E5E1]"
           />
           {fieldErrors.subject && (
             <p className="mt-1.5 text-xs text-red-700">{fieldErrors.subject}</p>
@@ -246,7 +246,7 @@ export default function ContactForm() {
         <div className="sm:col-span-2">
           <label
             htmlFor="contactMessage"
-            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#4A3F44]"
+            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#521D3D]"
           >
             Message *
           </label>
@@ -260,7 +260,7 @@ export default function ContactForm() {
             onChange={handleChange}
             placeholder="Write your message here..."
             aria-invalid={Boolean(fieldErrors.message)}
-            className="mt-2 w-full rounded-xl border border-[#E6CCD6] bg-[#FDF8FA] px-4 py-3 text-sm text-[#262023] outline-none transition focus:border-[#C76B91] focus:bg-white focus:ring-2 focus:ring-[#F5DCE5]"
+            className="mt-2 w-full rounded-xl border border-[#E4C7BE] bg-[#FCF4F2] px-4 py-3 text-sm text-[#2D1824] outline-none transition focus:border-[#521D3D] focus:bg-white focus:ring-2 focus:ring-[#F5E5E1]"
           />
           {fieldErrors.message && (
             <p className="mt-1.5 text-xs text-red-700">{fieldErrors.message}</p>
@@ -277,11 +277,11 @@ export default function ContactForm() {
         </p>
       )}
 
-      <div className="mt-7 flex justify-end border-t border-[#F3E2E9] pt-6">
+      <div className="mt-7 flex justify-end border-t border-[#F0DDD7] pt-6">
         <button
           type="submit"
           disabled={status === "submitting"}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#C76B91] px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-white shadow-sm transition hover:bg-[#B2587D] disabled:opacity-60 sm:w-auto"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#521D3D] px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#FCF4F2] shadow-sm transition hover:bg-[#3D142C] disabled:opacity-60 sm:w-auto"
         >
           {status === "submitting" ? (
             <>
@@ -290,7 +290,7 @@ export default function ContactForm() {
             </>
           ) : (
             <>
-              <Send className="h-4 w-4 text-[#F5DCE5]" />
+              <Send className="h-4 w-4 text-[#E4C7BE]" />
               Send Message
             </>
           )}

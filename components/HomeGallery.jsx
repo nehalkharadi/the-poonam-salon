@@ -1,47 +1,91 @@
 "use client";
 
+import { useRef } from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
+import Link from "next/link";
+import {
+  motion,
+  useScroll,
+  useTransform,
+  useReducedMotion,
+} from "framer-motion";
+import { ArrowRight } from "lucide-react";
 import { GALLERY_ITEMS } from "@/data/salonData";
-import { StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
+
+function StickyGalleryCard({ item, index, total, progress, prefersReducedMotion }) {
+  const targetScale = 1 - (total - 1 - index) * 0.04;
+  const rangeStart = index / total;
+  const scale = useTransform(progress, [rangeStart, 1], [1, targetScale]);
+
+  return (
+    <div
+      className="sticky pb-6 top-[calc(76px+var(--stack-idx)*10px)] sm:pb-12 sm:top-[calc(88px+var(--stack-idx)*18px)]"
+      style={{ "--stack-idx": index }}
+    >
+      <motion.figure
+        style={{ scale: prefersReducedMotion ? 1 : scale }}
+        className="group relative mx-auto max-w-4xl origin-top overflow-hidden rounded-2xl border border-[#E4C7BE] bg-white p-2.5 shadow-[0_24px_55px_-24px_rgba(82,29,61,0.25)] transition-colors hover:border-[#C18879] sm:rounded-3xl sm:p-4"
+      >
+        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#FCF4F2] sm:aspect-[16/9] sm:rounded-2xl">
+          <Image
+            src={item.src}
+            alt={item.alt}
+            fill
+            sizes="(max-width: 768px) 100vw, 880px"
+            className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#521D3D]/70 via-[#521D3D]/15 to-transparent"
+          />
+          <span className="absolute left-3 top-3 rounded-full border border-[#E4C7BE]/80 bg-[#FCF4F2]/95 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#521D3D] shadow-xs sm:left-4 sm:top-4 sm:px-3 sm:py-1">
+            0{index + 1} / 0{total}
+          </span>
+
+          <figcaption className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 p-4 text-[#FCF4F2] sm:gap-4 sm:p-7">
+            <div>
+              <span className="block text-[9px] font-semibold uppercase tracking-[0.2em] text-[#E4C7BE] sm:text-[10px]">
+                THE POONAM SALON
+              </span>
+              <span className="mt-0.5 block font-serif text-xl tracking-wide sm:mt-1 sm:text-3xl">
+                {item.caption}
+              </span>
+            </div>
+
+            <Link
+              href="/gallery"
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#E4C7BE]/80 bg-[#FCF4F2]/95 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#521D3D] transition hover:bg-[#521D3D] hover:text-[#FCF4F2] sm:gap-2 sm:px-4 sm:py-2 sm:text-[11px]"
+            >
+              View Gallery
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          </figcaption>
+        </div>
+      </motion.figure>
+    </div>
+  );
+}
 
 export default function HomeGallery() {
+  const containerRef = useRef(null);
+  const prefersReducedMotion = useReducedMotion();
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start start", "end end"],
+  });
+
   return (
-    <StaggerGroup className="flex gap-5 overflow-x-auto pb-4 snap-x snap-mandatory md:grid md:grid-cols-2 md:overflow-visible md:pb-0 lg:grid-cols-4">
-      {GALLERY_ITEMS.map((item, idx) => (
-        <StaggerItem
+    <div ref={containerRef} className="relative pt-2">
+      {GALLERY_ITEMS.map((item, index) => (
+        <StickyGalleryCard
           key={item.id}
-          className="min-w-[78%] snap-center sm:min-w-[48%] md:min-w-0"
-        >
-          <motion.figure
-            whileHover={{ y: -4 }}
-            transition={{ duration: 0.25 }}
-            className={`group relative overflow-hidden rounded-3xl border border-[#E7C8BF] bg-white shadow-[0_14px_34px_-22px_rgba(38,32,35,0.22)] ${
-              idx % 2 === 1 ? "lg:mt-6" : ""
-            }`}
-          >
-            <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#F5DCE5]/40">
-              <Image
-                src={item.src}
-                alt={item.alt}
-                fill
-                sizes="(max-width: 640px) 78vw, (max-width: 1024px) 48vw, 25vw"
-                className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-              />
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#262023]/55 via-transparent to-transparent opacity-80 transition-opacity duration-300 group-hover:opacity-95"
-              />
-              <figcaption className="absolute inset-x-0 bottom-0 flex items-center justify-between p-5 text-white">
-                <span className="font-serif text-lg tracking-wide">
-                  {item.caption}
-                </span>
-                <span className="h-[1px] w-7 bg-[#E7C8BF] transition-all duration-300 group-hover:w-10" />
-              </figcaption>
-            </div>
-          </motion.figure>
-        </StaggerItem>
+          item={item}
+          index={index}
+          total={GALLERY_ITEMS.length}
+          progress={scrollYProgress}
+          prefersReducedMotion={prefersReducedMotion}
+        />
       ))}
-    </StaggerGroup>
+    </div>
   );
 }
