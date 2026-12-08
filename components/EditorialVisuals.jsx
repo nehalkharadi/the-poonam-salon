@@ -128,7 +128,7 @@ export function HeroAtelierVisual() {
         {/* Floating editorial studio badge */}
         <div className="mt-4 flex items-center justify-between border-t border-[#D8CCB8] pt-4 text-xs tracking-wide text-[#5C5349]">
           <span className="uppercase tracking-[0.2em] font-medium">Zadeshwar · Bharuch</span>
-          <span className="font-serif italic text-sm text-[#521D3D]">Bharuch No.01 Professional Salon</span>
+          <span className="font-serif italic text-sm text-[#5E286D]">Bharuch No.01 Professional Salon</span>
         </div>
       </motion.div>
     </div>
@@ -209,16 +209,16 @@ export function PillarArtwork({ variant = "hair" }) {
 
 export function FounderPortraitFrame({ name = "THE POONAM SALON" }) {
   return (
-    <div className="relative overflow-hidden rounded-t-[180px] rounded-b-2xl border border-[#E4C7BE] bg-gradient-to-b from-[#FCF4F2] to-white p-8 text-center">
-      <div className="mx-auto max-w-[260px] overflow-hidden rounded-2xl border border-[#C69386]/50 bg-[#FCF4F2] shadow-sm">
+    <div className="relative overflow-hidden rounded-t-[180px] rounded-b-2xl border border-[#D2C4E3] bg-gradient-to-b from-[#F6F5FD] to-white p-8 text-center">
+      <div className="mx-auto max-w-[260px] overflow-hidden rounded-2xl border border-[#C69386]/50 bg-[#F6F5FD] shadow-sm">
         <img
           src="/images/poonam-logo.png"
           alt={name}
           className="block h-auto w-full object-contain"
         />
       </div>
-      <p className="mt-6 font-serif text-2xl tracking-[0.14em] text-[#521D3D]">{name}</p>
-      <p className="mt-1 text-xs uppercase tracking-[0.2em] text-[#C18879]">
+      <p className="mt-6 font-serif text-2xl tracking-[0.14em] text-[#5E286D]">{name}</p>
+      <p className="mt-1 text-xs uppercase tracking-[0.2em] text-[#AE7CAD]">
         Bharuch No.01 Professional Salon
       </p>
       <div className="mx-auto mt-5 h-px w-16 bg-[#C8A97E]" />

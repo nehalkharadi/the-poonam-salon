@@ -20,25 +20,25 @@ export const metadata = {
 
 export default function GalleryPage() {
   return (
-    <div className="bg-white text-[#2D1824]">
+    <div className="bg-white text-[#2A0E3C]">
       {/* Gallery Header */}
-      <section className="border-b border-[#E4C7BE] bg-gradient-to-b from-[#F5E5E1]/75 via-[#FCF4F2] to-white">
+      <section className="border-b border-[#D2C4E3] bg-gradient-to-b from-[#E6E6FA]/75 via-[#F6F5FD] to-white">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
           <HeroReveal delay={0.04}>
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#C18879]/60 bg-white px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9E6759]">
-              <Sparkles className="h-3.5 w-3.5 text-[#521D3D]" />
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#AE7CAD]/60 bg-white px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#5E286D]">
+              <Sparkles className="h-3.5 w-3.5 text-[#5E286D]" />
               {SALON_INFO.tagline}
             </span>
           </HeroReveal>
 
           <HeroReveal delay={0.12}>
-            <h1 className="mt-5 font-serif text-4xl font-medium text-[#521D3D] sm:text-5xl lg:text-6xl">
+            <h1 className="mt-5 font-serif text-4xl font-medium text-[#5E286D] sm:text-5xl lg:text-6xl">
               Studio &amp; Style Gallery
             </h1>
           </HeroReveal>
 
           <HeroReveal delay={0.2}>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#5B4552] sm:text-lg">
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#4B3359] sm:text-lg">
               A curated visual showcase of salon ambience, hair styling
               inspiration, dimensional color tones, and soothing spa care at{" "}
               {SALON_INFO.name}.
@@ -54,23 +54,23 @@ export default function GalleryPage() {
       <section className="bg-white pb-16 pt-4 sm:pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <div className="rounded-[32px] border border-[#C18879]/60 bg-gradient-to-br from-[#F5E5E1] via-[#FCF4F2] to-white px-6 py-12 text-center shadow-[0_22px_50px_-28px_rgba(82,29,61,0.22)] sm:px-12">
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#9E6759]">
+            <div className="rounded-[32px] border border-[#AE7CAD]/60 bg-gradient-to-br from-[#E6E6FA] via-[#F6F5FD] to-white px-6 py-12 text-center shadow-[0_22px_50px_-28px_rgba(42,14,60,0.22)] sm:px-12">
+              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#5E286D]">
                 {SALON_INFO.name}
               </p>
-              <h2 className="mx-auto mt-3 max-w-xl font-serif text-3xl font-medium text-[#521D3D] sm:text-4xl">
+              <h2 className="mx-auto mt-3 max-w-xl font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl">
                 Inspired for Your Next Look?
               </h2>
-              <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-[#5B4552] sm:text-base">
+              <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-[#4B3359] sm:text-base">
                 Book your appointment online and share your hair styling or
                 color inspiration with us.
               </p>
               <div className="mt-7">
                 <Link
                   href="/book-appointment"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#521D3D] px-8 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-[#FCF4F2] shadow-md transition duration-200 hover:-translate-y-0.5 hover:bg-[#3D142C]"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#5E286D] px-8 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-[#F6F5FD] shadow-md transition duration-200 hover:-translate-y-0.5 hover:bg-[#2A0E3C]"
                 >
-                  <Calendar className="h-4 w-4 text-[#E4C7BE]" />
+                  <Calendar className="h-4 w-4 text-[#D2C4E3]" />
                   Book Appointment
                 </Link>
               </div>

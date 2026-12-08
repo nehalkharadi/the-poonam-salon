@@ -37,7 +37,7 @@ export default function BrandLogo({
     </div>
   ) : (
     <div
-      className={`relative overflow-hidden rounded-2xl transition-transform duration-300 group-hover:scale-[1.02] ${sizeClasses} ${className}`}
+      className={`relative overflow-hidden rounded-2xl border border-[#AE7CAD]/45 bg-[#FCF4F2] transition-transform duration-300 group-hover:scale-[1.02] ${sizeClasses} ${className}`}
     >
       <Image
         src="/images/poonam-logo.png"

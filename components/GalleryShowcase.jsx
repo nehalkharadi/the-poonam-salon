@@ -109,15 +109,15 @@ export default function GalleryShowcase() {
   return (
     <div>
       {/* Horizontal Snap-Scrolling Inspiration Strip */}
-      <section className="border-b border-[#E4C7BE] bg-[#FCF4F2] py-12 sm:py-16">
+      <section className="border-b border-[#D2C4E3] bg-[#F6F5FD] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#9E6759]">
+                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#5E286D]">
                   Curated Lookbook
                 </p>
-                <h2 className="mt-2 font-serif text-2xl font-medium text-[#521D3D] sm:text-3xl">
+                <h2 className="mt-2 font-serif text-2xl font-medium text-[#5E286D] sm:text-3xl">
                   Studio &amp; Style Highlights
                 </h2>
               </div>
@@ -127,7 +127,7 @@ export default function GalleryShowcase() {
                   type="button"
                   onClick={() => scrollStrip("prev")}
                   aria-label="Scroll gallery left"
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#E4C7BE] bg-white text-[#521D3D] transition hover:border-[#521D3D] hover:bg-[#521D3D] hover:text-[#FCF4F2]"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#D2C4E3] bg-white text-[#5E286D] transition hover:border-[#5E286D] hover:bg-[#5E286D] hover:text-[#F6F5FD]"
                 >
                   <ChevronLeft className="h-4 w-4" />
                 </button>
@@ -135,7 +135,7 @@ export default function GalleryShowcase() {
                   type="button"
                   onClick={() => scrollStrip("next")}
                   aria-label="Scroll gallery right"
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#E4C7BE] bg-white text-[#521D3D] transition hover:border-[#521D3D] hover:bg-[#521D3D] hover:text-[#FCF4F2]"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#D2C4E3] bg-white text-[#5E286D] transition hover:border-[#5E286D] hover:bg-[#5E286D] hover:text-[#F6F5FD]"
                 >
                   <ChevronRight className="h-4 w-4" />
                 </button>
@@ -156,9 +156,9 @@ export default function GalleryShowcase() {
                   openLightbox(idx, e.currentTarget);
                 }}
                 aria-label={`View ${item.title} in lightbox`}
-                className="group relative min-w-[78%] shrink-0 snap-start overflow-hidden rounded-3xl border border-[#E4C7BE] bg-white text-left shadow-xs focus:outline-none focus:ring-2 focus:ring-[#521D3D] sm:min-w-[46%] lg:min-w-[31%]"
+                className="group relative min-w-[78%] shrink-0 snap-start overflow-hidden rounded-3xl border border-[#D2C4E3] bg-white text-left shadow-xs focus:outline-none focus:ring-2 focus:ring-[#5E286D] sm:min-w-[46%] lg:min-w-[31%]"
               >
-                <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#FCF4F2]">
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F6F5FD]">
                   <Image
                     src={item.src}
                     alt={item.alt}
@@ -168,13 +168,13 @@ export default function GalleryShowcase() {
                   />
                   <div
                     aria-hidden="true"
-                    className="absolute inset-0 bg-gradient-to-t from-[#521D3D]/70 via-transparent to-transparent"
+                    className="absolute inset-0 bg-gradient-to-t from-[#5E286D]/70 via-transparent to-transparent"
                   />
-                  <span className="absolute right-3.5 top-3.5 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-[#521D3D] opacity-0 shadow-xs transition duration-200 group-hover:opacity-100">
-                    <Expand className="h-4 w-4 text-[#521D3D]" />
+                  <span className="absolute right-3.5 top-3.5 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-[#5E286D] opacity-0 shadow-xs transition duration-200 group-hover:opacity-100">
+                    <Expand className="h-4 w-4 text-[#5E286D]" />
                   </span>
-                  <div className="absolute inset-x-0 bottom-0 p-5 text-[#FCF4F2]">
-                    <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-[#E4C7BE]">
+                  <div className="absolute inset-x-0 bottom-0 p-5 text-[#F6F5FD]">
+                    <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D2C4E3]">
                       {item.category}
                     </span>
                     <span className="mt-1 block font-serif text-xl">
@@ -190,7 +190,7 @@ export default function GalleryShowcase() {
 
       {/* Editorial Masonry / Portrait + Landscape Grid */}
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
-        <div className="flex flex-col gap-3 border-b border-[#E4C7BE] pb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-4 sm:pb-6">
+        <div className="flex flex-col gap-3 border-b border-[#D2C4E3] pb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-4 sm:pb-6">
           <div
             role="tablist"
             aria-label="Gallery categories"
@@ -210,15 +210,15 @@ export default function GalleryShowcase() {
                   }}
                   className={`relative shrink-0 rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] transition-colors ${
                     active
-                      ? "text-[#FCF4F2]"
-                      : "border border-[#E4C7BE] bg-white text-[#521D3D] hover:bg-[#FCF4F2]"
+                      ? "text-[#F6F5FD]"
+                      : "border border-[#D2C4E3] bg-white text-[#5E286D] hover:bg-[#F6F5FD]"
                   }`}
                 >
                   {active && (
                     <motion.span
                       layoutId="gallery-filter-pill"
                       transition={{ type: "spring", stiffness: 360, damping: 30 }}
-                      className="absolute inset-0 rounded-full bg-[#521D3D]"
+                      className="absolute inset-0 rounded-full bg-[#5E286D]"
                     />
                   )}
                   <span className="relative z-10">{filter}</span>
@@ -226,7 +226,7 @@ export default function GalleryShowcase() {
               );
             })}
           </div>
-          <p className="text-xs text-[#745B68]">
+          <p className="text-xs text-[#6B4E7A]">
             Click any image to open full view
           </p>
         </div>
@@ -265,10 +265,10 @@ export default function GalleryShowcase() {
                     type="button"
                     onClick={(e) => openLightbox(idx, e.currentTarget)}
                     aria-label={`Open ${item.title} in full-screen gallery`}
-                    className="group relative block h-full w-full overflow-hidden rounded-3xl border border-[#E4C7BE] bg-white p-2 text-left shadow-[0_14px_34px_-22px_rgba(82,29,61,0.2)] transition hover:border-[#521D3D] focus:outline-none focus:ring-2 focus:ring-[#521D3D]"
+                    className="group relative block h-full w-full overflow-hidden rounded-3xl border border-[#D2C4E3] bg-white p-2 text-left shadow-[0_14px_34px_-22px_rgba(42,14,60,0.2)] transition hover:border-[#5E286D] focus:outline-none focus:ring-2 focus:ring-[#5E286D]"
                   >
                     <div
-                      className={`relative w-full overflow-hidden rounded-2xl bg-[#FCF4F2] ${aspectClass} lg:h-full lg:min-h-[300px]`}
+                      className={`relative w-full overflow-hidden rounded-2xl bg-[#F6F5FD] ${aspectClass} lg:h-full lg:min-h-[300px]`}
                     >
                       <Image
                         src={item.src}
@@ -279,21 +279,21 @@ export default function GalleryShowcase() {
                       />
                       <div
                         aria-hidden="true"
-                        className="absolute inset-0 bg-gradient-to-t from-[#521D3D]/70 via-[#521D3D]/10 to-transparent opacity-80 transition-opacity duration-300 group-hover:opacity-95"
+                        className="absolute inset-0 bg-gradient-to-t from-[#5E286D]/70 via-[#5E286D]/10 to-transparent opacity-80 transition-opacity duration-300 group-hover:opacity-95"
                       />
-                      <span className="absolute right-4 top-4 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-[#521D3D] opacity-0 shadow-xs transition duration-200 group-hover:opacity-100">
-                        <Expand className="h-4 w-4 text-[#521D3D]" />
+                      <span className="absolute right-4 top-4 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-[#5E286D] opacity-0 shadow-xs transition duration-200 group-hover:opacity-100">
+                        <Expand className="h-4 w-4 text-[#5E286D]" />
                       </span>
-                      <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5 text-[#FCF4F2]">
+                      <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5 text-[#F6F5FD]">
                         <div>
-                          <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-[#E4C7BE]">
+                          <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D2C4E3]">
                             {item.category}
                           </span>
                           <span className="mt-1 block font-serif text-xl sm:text-2xl">
                             {item.title}
                           </span>
                         </div>
-                        <span className="h-[1px] w-7 shrink-0 bg-[#C18879] transition-all duration-300 group-hover:w-11" />
+                        <span className="h-[1px] w-7 shrink-0 bg-[#AE7CAD] transition-all duration-300 group-hover:w-11" />
                       </div>
                     </div>
                   </button>
@@ -317,7 +317,7 @@ export default function GalleryShowcase() {
             aria-modal="true"
             aria-label={`${activeItem.title} image lightbox`}
             onClick={closeLightbox}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-[#2D1824]/92 p-2.5 backdrop-blur-sm sm:p-6"
+            className="fixed inset-0 z-50 flex items-center justify-center bg-[#2A0E3C]/92 p-2.5 backdrop-blur-sm sm:p-6"
           >
             <motion.div
               initial={{ opacity: 0, scale: 0.96, y: 12 }}
@@ -325,16 +325,16 @@ export default function GalleryShowcase() {
               exit={{ opacity: 0, scale: 0.96, y: 12 }}
               transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-4xl overflow-hidden rounded-2xl border border-[#C18879]/55 bg-[#FCF4F2] shadow-2xl sm:rounded-3xl"
+              className="relative w-full max-w-4xl overflow-hidden rounded-2xl border border-[#AE7CAD]/55 bg-[#F6F5FD] shadow-2xl sm:rounded-3xl"
             >
               {/* Top Bar */}
-              <div className="flex items-center justify-between gap-3 border-b border-[#E4C7BE] px-4 py-3 sm:px-6 sm:py-3.5">
+              <div className="flex items-center justify-between gap-3 border-b border-[#D2C4E3] px-4 py-3 sm:px-6 sm:py-3.5">
                 <div className="min-w-0">
-                  <p className="truncate text-[10px] font-semibold uppercase tracking-[0.18em] text-[#9E6759]">
+                  <p className="truncate text-[10px] font-semibold uppercase tracking-[0.18em] text-[#5E286D]">
                     {activeItem.category} · {lightboxIndex + 1} /{" "}
                     {filteredItems.length}
                   </p>
-                  <p className="truncate font-serif text-lg text-[#521D3D] sm:text-xl">
+                  <p className="truncate font-serif text-lg text-[#5E286D] sm:text-xl">
                     {activeItem.title}
                   </p>
                 </div>
@@ -344,14 +344,14 @@ export default function GalleryShowcase() {
                   type="button"
                   onClick={closeLightbox}
                   aria-label="Close lightbox"
-                  className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#E4C7BE] bg-white text-[#521D3D] transition hover:bg-[#521D3D] hover:text-[#FCF4F2] focus:outline-none focus:ring-2 focus:ring-[#521D3D] sm:h-10 sm:w-10"
+                  className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#D2C4E3] bg-white text-[#5E286D] transition hover:bg-[#5E286D] hover:text-[#F6F5FD] focus:outline-none focus:ring-2 focus:ring-[#5E286D] sm:h-10 sm:w-10"
                 >
                   <X className="h-4 w-4 sm:h-5 sm:w-5" />
                 </button>
               </div>
 
               {/* Large Image Stage */}
-              <div className="relative flex h-[54dvh] w-full items-center justify-center bg-[#2D1824] sm:h-[70vh]">
+              <div className="relative flex h-[54dvh] w-full items-center justify-center bg-[#2A0E3C] sm:h-[70vh]">
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={activeItem.id}
@@ -375,7 +375,7 @@ export default function GalleryShowcase() {
                   type="button"
                   onClick={showPrev}
                   aria-label="Previous image"
-                  className="absolute left-2.5 top-1/2 -translate-y-1/2 inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E4C7BE] bg-[#FCF4F2]/95 text-[#521D3D] shadow-md transition hover:bg-[#521D3D] hover:text-[#FCF4F2] focus:outline-none focus:ring-2 focus:ring-[#521D3D] sm:left-5 sm:h-11 sm:w-11"
+                  className="absolute left-2.5 top-1/2 -translate-y-1/2 inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#D2C4E3] bg-[#F6F5FD]/95 text-[#5E286D] shadow-md transition hover:bg-[#5E286D] hover:text-[#F6F5FD] focus:outline-none focus:ring-2 focus:ring-[#5E286D] sm:left-5 sm:h-11 sm:w-11"
                 >
                   <ChevronLeft className="h-4 w-4 sm:h-5 sm:w-5" />
                 </button>
@@ -384,16 +384,16 @@ export default function GalleryShowcase() {
                   type="button"
                   onClick={showNext}
                   aria-label="Next image"
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E4C7BE] bg-[#FCF4F2]/95 text-[#521D3D] shadow-md transition hover:bg-[#521D3D] hover:text-[#FCF4F2] focus:outline-none focus:ring-2 focus:ring-[#521D3D] sm:right-5 sm:h-11 sm:w-11"
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#D2C4E3] bg-[#F6F5FD]/95 text-[#5E286D] shadow-md transition hover:bg-[#5E286D] hover:text-[#F6F5FD] focus:outline-none focus:ring-2 focus:ring-[#5E286D] sm:right-5 sm:h-11 sm:w-11"
                 >
                   <ChevronRight className="h-4 w-4 sm:h-5 sm:w-5" />
                 </button>
               </div>
 
               {/* Caption Footer */}
-              <div className="flex flex-wrap items-center justify-between gap-2 bg-[#FCF4F2] px-4 py-3 text-xs text-[#5B4552] sm:px-6">
+              <div className="flex flex-wrap items-center justify-between gap-2 bg-[#F6F5FD] px-4 py-3 text-xs text-[#4B3359] sm:px-6">
                 <span>{activeItem.alt}</span>
-                <span className="hidden text-[11px] text-[#9E6759] sm:inline">
+                <span className="hidden text-[11px] text-[#5E286D] sm:inline">
                   Use ← / → keys to navigate · Esc to close
                 </span>
               </div>

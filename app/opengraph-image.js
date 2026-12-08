@@ -24,9 +24,9 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "space-between",
-          backgroundColor: "#FCF4F2",
+          backgroundColor: "#F6F5FD",
           padding: "48px 64px",
-          border: "16px solid #E4C7BE",
+          border: "16px solid #AE7CAD",
         }}
       >
         <div
@@ -42,7 +42,7 @@ export default function OpenGraphImage() {
               fontSize: 20,
               letterSpacing: "0.22em",
               textTransform: "uppercase",
-              color: "#521D3D",
+              color: "#5E286D",
               fontWeight: 600,
             }}
           >
@@ -53,7 +53,7 @@ export default function OpenGraphImage() {
               fontSize: 18,
               letterSpacing: "0.18em",
               textTransform: "uppercase",
-              color: "#C18879",
+              color: "#AE7CAD",
             }}
           >
             Zadeshwar · Bharuch
@@ -77,10 +77,10 @@ export default function OpenGraphImage() {
             width: "100%",
             alignItems: "center",
             justifyContent: "center",
-            borderTop: "2px solid #E4C7BE",
+            borderTop: "2px solid #AE7CAD",
             paddingTop: 20,
             fontSize: 20,
-            color: "#521D3D",
+            color: "#2A0E3C",
           }}
         >
           <span>G-39, Rang Complex INOX, Zadeshwar, Bharuch, Gujarat, India.</span>

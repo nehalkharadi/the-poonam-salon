@@ -24,9 +24,9 @@ function StickyGalleryCard({ item, index, total, progress, prefersReducedMotion 
     >
       <motion.figure
         style={{ scale: prefersReducedMotion ? 1 : scale }}
-        className="group relative mx-auto max-w-4xl origin-top overflow-hidden rounded-2xl border border-[#E4C7BE] bg-white p-2.5 shadow-[0_24px_55px_-24px_rgba(82,29,61,0.25)] transition-colors hover:border-[#C18879] sm:rounded-3xl sm:p-4"
+        className="group relative mx-auto max-w-4xl origin-top overflow-hidden rounded-2xl border border-[#D2C4E3] bg-white p-2.5 shadow-[0_24px_55px_-24px_rgba(42,14,60,0.25)] transition-colors hover:border-[#AE7CAD] sm:rounded-3xl sm:p-4"
       >
-        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#FCF4F2] sm:aspect-[16/9] sm:rounded-2xl">
+        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#F6F5FD] sm:aspect-[16/9] sm:rounded-2xl">
           <Image
             src={item.src}
             alt={item.alt}
@@ -36,15 +36,15 @@ function StickyGalleryCard({ item, index, total, progress, prefersReducedMotion 
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#521D3D]/70 via-[#521D3D]/15 to-transparent"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#5E286D]/70 via-[#5E286D]/15 to-transparent"
           />
-          <span className="absolute left-3 top-3 rounded-full border border-[#E4C7BE]/80 bg-[#FCF4F2]/95 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#521D3D] shadow-xs sm:left-4 sm:top-4 sm:px-3 sm:py-1">
+          <span className="absolute left-3 top-3 rounded-full border border-[#D2C4E3]/80 bg-[#F6F5FD]/95 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#5E286D] shadow-xs sm:left-4 sm:top-4 sm:px-3 sm:py-1">
             0{index + 1} / 0{total}
           </span>
 
-          <figcaption className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 p-4 text-[#FCF4F2] sm:gap-4 sm:p-7">
+          <figcaption className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 p-4 text-[#F6F5FD] sm:gap-4 sm:p-7">
             <div>
-              <span className="block text-[9px] font-semibold uppercase tracking-[0.2em] text-[#E4C7BE] sm:text-[10px]">
+              <span className="block text-[9px] font-semibold uppercase tracking-[0.2em] text-[#D2C4E3] sm:text-[10px]">
                 THE POONAM SALON
               </span>
               <span className="mt-0.5 block font-serif text-xl tracking-wide sm:mt-1 sm:text-3xl">
@@ -54,7 +54,7 @@ function StickyGalleryCard({ item, index, total, progress, prefersReducedMotion 
 
             <Link
               href="/gallery"
-              className="inline-flex items-center gap-1.5 rounded-full border border-[#E4C7BE]/80 bg-[#FCF4F2]/95 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#521D3D] transition hover:bg-[#521D3D] hover:text-[#FCF4F2] sm:gap-2 sm:px-4 sm:py-2 sm:text-[11px]"
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#D2C4E3]/80 bg-[#F6F5FD]/95 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#5E286D] transition hover:bg-[#5E286D] hover:text-[#F6F5FD] sm:gap-2 sm:px-4 sm:py-2 sm:text-[11px]"
             >
               View Gallery
               <ArrowRight className="h-3.5 w-3.5" />

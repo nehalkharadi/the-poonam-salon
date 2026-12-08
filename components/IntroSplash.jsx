@@ -53,15 +53,15 @@ export default function IntroSplash() {
           role="dialog"
           aria-modal="true"
           aria-label="Welcome to THE POONAM SALON"
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden bg-gradient-to-b from-[#FCF4F2] via-[#F5E5E1] to-[#FCF4F2] px-4 text-center"
+          className="fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden bg-gradient-to-b from-[#E6E6FA] via-[#F2F2FC] to-[#E6E6FA] px-4 text-center"
         >
-          {/* Soft Ambient Rose-Gold Aura */}
+          {/* Soft Ambient Lavender & Plum Aura */}
           <motion.div
             aria-hidden="true"
             initial={{ scale: 0.7, opacity: 0 }}
-            animate={{ scale: 1.15, opacity: 0.55 }}
+            animate={{ scale: 1.15, opacity: 0.5 }}
             transition={{ duration: 1.8, ease: EASE_LUXURY }}
-            className="pointer-events-none absolute h-[320px] w-[320px] rounded-full bg-gradient-to-tr from-[#F5E5E1] via-white to-[#E4C7BE] blur-3xl sm:h-[460px] sm:w-[460px]"
+            className="pointer-events-none absolute h-[320px] w-[320px] rounded-full bg-gradient-to-tr from-[#AE7CAD]/35 via-white to-[#E6E6FA] blur-3xl sm:h-[460px] sm:w-[460px]"
           />
 
           {/* Subtle Decorative Framed Border */}
@@ -70,14 +70,14 @@ export default function IntroSplash() {
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.9, ease: EASE_LUXURY }}
-            className="pointer-events-none absolute inset-3 rounded-2xl border border-[#C18879]/35 sm:inset-8 sm:rounded-3xl"
+            className="pointer-events-none absolute inset-3 rounded-2xl border border-[#AE7CAD]/55 sm:inset-8 sm:rounded-3xl"
           />
 
           {/* Skip Button */}
           <button
             type="button"
             onClick={() => setVisible(false)}
-            className="absolute right-5 top-5 z-10 rounded-full border border-[#C18879]/50 bg-white/85 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#521D3D] backdrop-blur-xs transition hover:bg-[#521D3D] hover:text-white sm:right-12 sm:top-11 sm:px-4 sm:text-[11px]"
+            className="absolute right-5 top-5 z-10 rounded-full border border-[#5E286D]/40 bg-white/90 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#2A0E3C] backdrop-blur-xs transition hover:bg-[#5E286D] hover:text-[#E6E6FA] sm:right-12 sm:top-11 sm:px-4 sm:text-[11px]"
           >
             Skip
           </button>
@@ -89,7 +89,7 @@ export default function IntroSplash() {
               initial={{ opacity: 0, y: 12, letterSpacing: "0.22em" }}
               animate={{ opacity: 1, y: 0, letterSpacing: "0.38em" }}
               transition={{ duration: 0.75, delay: 0.1, ease: EASE_LUXURY }}
-              className="pl-[0.38em] font-serif text-lg font-semibold uppercase text-[#C18879] min-[375px]:text-xl sm:text-2xl md:text-3xl"
+              className="pl-[0.38em] font-serif text-lg font-semibold uppercase text-[#5E286D] min-[375px]:text-xl sm:text-2xl md:text-3xl"
             >
               THE
             </motion.span>
@@ -97,7 +97,7 @@ export default function IntroSplash() {
             {/* "POONAM" — Staggered Masked Letter-by-Letter Reveal */}
             <p
               aria-label="THE POONAM SALON"
-              className="mt-2 flex items-center justify-center gap-[0.1em] overflow-hidden py-2 font-serif text-[38px] font-semibold text-[#521D3D] min-[375px]:text-5xl sm:gap-[0.18em] sm:text-7xl md:text-8xl"
+              className="mt-2 flex items-center justify-center gap-[0.1em] overflow-hidden py-2 font-serif text-[38px] font-semibold text-[#2A0E3C] min-[375px]:text-5xl sm:gap-[0.18em] sm:text-7xl md:text-8xl"
             >
               {POONAM_LETTERS.map((letter, index) => (
                 <motion.span
@@ -119,19 +119,19 @@ export default function IntroSplash() {
               ))}
             </p>
 
-            {/* "SALON" with Expanding Rose-Gold Hairlines */}
+            {/* "SALON" with Expanding Pastel Plum Hairlines */}
             <div className="mt-2.5 flex items-center justify-center gap-3 sm:mt-3 sm:gap-6">
               <motion.span
                 initial={{ scaleX: 0 }}
                 animate={{ scaleX: 1 }}
                 transition={{ duration: 0.8, delay: 0.85, ease: EASE_LUXURY }}
-                className="h-[1.5px] w-7 origin-right bg-[#C18879] min-[375px]:w-10 sm:w-24"
+                className="h-[1.5px] w-7 origin-right bg-[#AE7CAD] min-[375px]:w-10 sm:w-24"
               />
               <motion.span
                 initial={{ opacity: 0, letterSpacing: "0.24em" }}
                 animate={{ opacity: 1, letterSpacing: "0.42em" }}
                 transition={{ duration: 0.85, delay: 0.78, ease: EASE_LUXURY }}
-                className="pl-[0.42em] font-sans text-xs font-semibold uppercase text-[#521D3D] min-[375px]:text-sm sm:text-base md:text-lg"
+                className="pl-[0.42em] font-sans text-xs font-semibold uppercase text-[#5E286D] min-[375px]:text-sm sm:text-base md:text-lg"
               >
                 SALON
               </motion.span>
@@ -139,7 +139,7 @@ export default function IntroSplash() {
                 initial={{ scaleX: 0 }}
                 animate={{ scaleX: 1 }}
                 transition={{ duration: 0.8, delay: 0.85, ease: EASE_LUXURY }}
-                className="h-[1.5px] w-7 origin-left bg-[#C18879] min-[375px]:w-10 sm:w-24"
+                className="h-[1.5px] w-7 origin-left bg-[#AE7CAD] min-[375px]:w-10 sm:w-24"
               />
             </div>
 
@@ -148,7 +148,7 @@ export default function IntroSplash() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 1.15, ease: EASE_LUXURY }}
-              className="mt-4 pl-[0.18em] text-[10px] font-semibold uppercase tracking-[0.18em] text-[#9E6759] sm:mt-5 sm:pl-[0.22em] sm:text-xs sm:tracking-[0.22em]"
+              className="mt-4 pl-[0.18em] text-[10px] font-semibold uppercase tracking-[0.18em] text-[#5E286D] sm:mt-5 sm:pl-[0.22em] sm:text-xs sm:tracking-[0.22em]"
             >
               {SALON_INFO.tagline}
             </motion.p>
