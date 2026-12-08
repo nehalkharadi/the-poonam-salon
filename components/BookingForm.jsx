@@ -649,7 +649,7 @@ export default function BookingForm({ initialServiceId = "" }) {
                   maxLength={500}
                   value={formData.additionalMessage}
                   onChange={handleInputChange}
-                  placeholder="Share any hair care notes or styling preferences..."
+                  placeholder="Any hair or skin preferences you would like us to know..."
                   className="mt-2 w-full rounded-xl border border-[#D2C4E3] bg-[#F6F5FD] px-4 py-3 text-sm text-[#2A0E3C] outline-none transition focus:border-[#5E286D] focus:bg-white focus:ring-2 focus:ring-[#E6E6FA]"
                 />
               </div>

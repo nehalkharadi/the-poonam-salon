@@ -33,15 +33,14 @@ export default function GalleryPage() {
 
           <HeroReveal delay={0.12}>
             <h1 className="mt-5 font-serif text-4xl font-medium text-[#5E286D] sm:text-5xl lg:text-6xl">
-              Studio &amp; Style Gallery
+              Salon Gallery
             </h1>
           </HeroReveal>
 
           <HeroReveal delay={0.2}>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#4B3359] sm:text-lg">
-              A curated visual showcase of salon ambience, hair styling
-              inspiration, dimensional color tones, and soothing spa care at{" "}
-              {SALON_INFO.name}.
+              Take a look at our salon space, hair styling looks, hair color
+              ideas, and skin care area at {SALON_INFO.name}.
             </p>
           </HeroReveal>
         </div>
@@ -62,8 +61,8 @@ export default function GalleryPage() {
                 Inspired for Your Next Look?
               </h2>
               <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-[#4B3359] sm:text-base">
-                Book your appointment online and share your hair styling or
-                color inspiration with us.
+                Book your appointment online and let us know the hair or skin
+                service you would like.
               </p>
               <div className="mt-7">
                 <Link

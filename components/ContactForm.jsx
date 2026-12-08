@@ -157,7 +157,7 @@ export default function ContactForm() {
             Send Us a Message
           </h2>
           <p className="mt-1 text-sm text-[#4B3359]">
-            Have a question about our hair or facial services? Write to us.
+            Ask us about haircuts, spa, treatments, cleanups, or facials.
           </p>
         </div>
         <Sparkles className="hidden h-6 w-6 text-[#AE7CAD] sm:block" />

@@ -16,9 +16,9 @@ export const SERVICE_CATEGORIES = [
     id: "hair-cut-styling",
     title: "Hair Cut & Styling",
     shortDesc:
-      "Precision cuts, effortless blowouts, and occasion styling shaped to complement your natural features and daily routine.",
+      "Clean haircuts, wash & blow-dry, curls, and ironing styled to suit your face shape and daily look.",
     image: "/images/service-haircut.jpg",
-    imageAlt: "Stylist finishing a sleek layered blowout at THE POONAM SALON",
+    imageAlt: "Hair cut and blow-dry styling at THE POONAM SALON",
     services: [
       {
         id: "hair-cut",
@@ -62,9 +62,9 @@ export const SERVICE_CATEGORIES = [
     id: "hair-massage-spa",
     title: "Hair Massage & Spa",
     shortDesc:
-      "Calming scalp massage and nourishing steam spa rituals designed to relax your senses and leave hair soft and refreshed.",
+      "Relaxing oil massages and hair spa sessions that nourish your scalp and leave your hair soft and smooth.",
     image: "/images/service-massage.jpg",
-    imageAlt: "Serene hair massage and spa suite with warm linen towels",
+    imageAlt: "Hair massage and hair spa room at THE POONAM SALON",
     services: [
       {
         id: "basic-oil-massage",
@@ -96,9 +96,9 @@ export const SERVICE_CATEGORIES = [
     id: "hair-treatments",
     title: "Hair Treatments",
     shortDesc:
-      "Targeted smoothing, hydration, and repair rituals that restore natural shine, manageability, and silky movement.",
+      "Hair fall care, protein, keratin, and straightening treatments to improve hair strength, shine, and smoothness.",
     image: "/images/service-treatments.jpg",
-    imageAlt: "Smooth glossy hair following a restorative salon hair treatment",
+    imageAlt: "Smooth hair following a professional hair treatment",
     services: [
       {
         id: "dandruff-hair-fall-treatment",
@@ -136,9 +136,9 @@ export const SERVICE_CATEGORIES = [
     id: "hair-color-highlights",
     title: "Hair Color & Highlights",
     shortDesc:
-      "Luminous global color, soft dimensional highlights, and blended tones crafted for radiant, healthy-looking hair.",
+      "Root touch-ups, global hair color, highlights, and balayage shades applied with care for even, rich color.",
     image: "/images/service-color.jpg",
-    imageAlt: "Dimensional glossy hair color and highlights in warm salon light",
+    imageAlt: "Hair color and highlights styling at THE POONAM SALON",
     services: [
       {
         id: "root-touch-up",
@@ -176,9 +176,9 @@ export const SERVICE_CATEGORIES = [
     id: "cleanup",
     title: "CLEANUP",
     shortDesc:
-      "Refreshing facial cleanups designed to purify pores, brighten dull skin, and restore natural radiance.",
+      "Skin cleanups to remove dirt, tan, and dullness while keeping your skin fresh, clean, and glowing.",
     image: "/images/service-cleanup.jpg",
-    imageAlt: "Refreshing facial cleanup care setup at THE POONAM SALON",
+    imageAlt: "Facial cleanup setup at THE POONAM SALON",
     services: [
       {
         id: "cleanup-lotus",
@@ -221,9 +221,9 @@ export const SERVICE_CATEGORIES = [
     id: "lotus-facial",
     title: "LOTUS FACIAL",
     shortDesc:
-      "Targeted Lotus facial rituals tailored for hydration, oil balance, luminous glow, and age-defying skin care.",
+      "Lotus facial treatments suited for dry, oily, or combination skin to improve glow, hydration, and skin tone.",
     image: "/images/service-lotus-facial.jpg",
-    imageAlt: "Lotus facial treatment suite in blush and white tones",
+    imageAlt: "Lotus facial care room at THE POONAM SALON",
     services: [
       {
         id: "lotus-hydravital-facial",
@@ -278,9 +278,9 @@ export const SERVICE_CATEGORIES = [
     id: "organic-facial",
     title: "ORGANIC FACIAL",
     shortDesc:
-      "Botanical-rich organic facials crafted for deep hydration, acne care, and balanced sebum control.",
+      "Gentle organic facials for deep hydration, acne care, and balanced oil control.",
     image: "/images/gallery-2.jpg",
-    imageAlt: "Botanical care bottles and studio essentials on white marble at THE POONAM SALON",
+    imageAlt: "Organic facial care products at THE POONAM SALON",
     services: [
       {
         id: "organic-hydra-bath",
@@ -317,24 +317,24 @@ export const ALL_SERVICES = SERVICE_CATEGORIES.flatMap((category) =>
 
 export const WHY_CHOOSE_US = [
   {
-    title: "Thoughtful Style Consultations",
+    title: "Personal Style Advice",
     description:
-      "Every appointment begins with an attentive conversation about your hair texture, preferences, and personal style.",
+      "We talk through your hair or skin needs first so you get a look that actually works for you.",
   },
   {
-    title: "Serene & Hygienic Space",
+    title: "Clean & Comfortable Salon",
     description:
-      "Designed in calming blush and white tones, our Zadeshwar studio offers a clean, unhurried environment where you can unwind.",
+      "A neat, hygienic salon space in Zadeshwar where you can relax comfortably during every visit.",
   },
   {
-    title: "Tailored Hair Care Rituals",
+    title: "Quality Hair & Skin Products",
     description:
-      "From everyday styling to deep restorative care, each session is adapted to suit your hair's natural feel and finish.",
+      "We use trusted products across our hair spa, treatment, cleanup, and facial services.",
   },
   {
-    title: "Refined, Lasting Finish",
+    title: "Easy-to-Manage Results",
     description:
-      "Focused on smooth, polished, wearable results that look effortless in the salon chair and stay easy to manage at home.",
+      "Every cut, color, and treatment is finished neatly so your hair looks good even after you leave.",
   },
 ];
 
@@ -342,26 +342,26 @@ export const GALLERY_ITEMS = [
   {
     id: "gallery-1",
     src: "/images/gallery-1.jpg",
-    alt: "Blush pink reception lounge and rose-gold interior at THE POONAM SALON",
-    caption: "Studio Lounge",
+    alt: "Reception waiting lounge at THE POONAM SALON",
+    caption: "Salon Lounge",
   },
   {
     id: "gallery-2",
     src: "/images/gallery-2.jpg",
-    alt: "Rose-gold styling brushes and salon tools arranged on white marble",
-    caption: "Precision Tools",
+    alt: "Hair styling brushes and care products at THE POONAM SALON",
+    caption: "Salon Tools",
   },
   {
     id: "gallery-3",
     src: "/images/gallery-3.jpg",
-    alt: "Stylist crafting soft luminous waves inside THE POONAM SALON",
-    caption: "Signature Styling",
+    alt: "Hair styling and wave finishing at THE POONAM SALON",
+    caption: "Hair Styling",
   },
   {
     id: "gallery-4",
     src: "/images/gallery-4.jpg",
-    alt: "Finished glossy waves styled with a delicate rose-gold hair clip",
-    caption: "Effortless Finish",
+    alt: "Finished occasion hairstyle with soft waves",
+    caption: "Finished Look",
   },
 ];
 
@@ -369,7 +369,7 @@ export const STUDIO_GALLERY = [
   {
     id: "studio-interior",
     src: "/images/hero-salon.jpg",
-    alt: "Blush pink and white marble interior of THE POONAM SALON",
+    alt: "Interior view of THE POONAM SALON",
     title: "Salon Interior",
     category: "Ambience",
     layout: "landscape",
@@ -377,7 +377,7 @@ export const STUDIO_GALLERY = [
   {
     id: "studio-lounge",
     src: "/images/gallery-1.jpg",
-    alt: "Blush velvet lounge seating and rose-gold interior accents",
+    alt: "Waiting lounge seating at THE POONAM SALON",
     title: "Reception Lounge",
     category: "Ambience",
     layout: "portrait",
@@ -385,7 +385,7 @@ export const STUDIO_GALLERY = [
   {
     id: "hairstyling-blowout",
     src: "/images/service-haircut.jpg",
-    alt: "Hair styling and layered blowout inspiration in bright salon light",
+    alt: "Hair cut and blow-dry styling",
     title: "Hair Cut & Styling",
     category: "Hair Styling",
     layout: "landscape",
@@ -393,15 +393,15 @@ export const STUDIO_GALLERY = [
   {
     id: "occasion-waves",
     src: "/images/gallery-4.jpg",
-    alt: "Soft glossy waves finished with a delicate rose-gold hair clip",
-    title: "Occasion Hair Inspiration",
+    alt: "Soft waves hairstyle with hair clip",
+    title: "Occasion Hair Look",
     category: "Hair Styling",
     layout: "portrait",
   },
   {
     id: "color-highlights",
     src: "/images/service-color.jpg",
-    alt: "Dimensional hair color and highlights in soft waves",
+    alt: "Hair color and highlights in soft waves",
     title: "Hair Color & Highlights",
     category: "Color Inspiration",
     layout: "landscape",
@@ -409,7 +409,7 @@ export const STUDIO_GALLERY = [
   {
     id: "styling-corner",
     src: "/images/about-salon.jpg",
-    alt: "Blush velvet styling chair and arched rose-gold mirror station",
+    alt: "Styling chair and mirror station at THE POONAM SALON",
     title: "Styling Station",
     category: "Ambience",
     layout: "portrait",
@@ -417,7 +417,7 @@ export const STUDIO_GALLERY = [
   {
     id: "hair-spa-ritual",
     src: "/images/service-massage.jpg",
-    alt: "Calm white-and-blush hair spa and scalp massage treatment room",
+    alt: "Hair massage and spa room",
     title: "Hair Massage & Spa",
     category: "Spa & Treatments",
     layout: "landscape",
@@ -425,24 +425,24 @@ export const STUDIO_GALLERY = [
   {
     id: "smooth-treatment",
     src: "/images/service-treatments.jpg",
-    alt: "Smooth glossy hair following a restorative salon treatment",
-    title: "Treatment Finish",
+    alt: "Smooth hair after salon treatment",
+    title: "Hair Treatment Finish",
     category: "Spa & Treatments",
     layout: "landscape",
   },
   {
     id: "salon-tools",
     src: "/images/gallery-2.jpg",
-    alt: "Rose-gold shears, brushes, and botanical care bottles on marble",
-    title: "Precision Tools",
+    alt: "Hair styling brushes, shears, and serum bottles",
+    title: "Salon Tools & Care",
     category: "Studio Details",
     layout: "square",
   },
   {
     id: "wave-artistry",
     src: "/images/gallery-3.jpg",
-    alt: "Soft luminous waves being styled in natural salon light",
-    title: "Soft Wave Styling",
+    alt: "Soft wave hair styling",
+    title: "Wave Styling",
     category: "Hair Styling",
     layout: "square",
   },

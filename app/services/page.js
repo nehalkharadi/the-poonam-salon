@@ -74,8 +74,8 @@ export default async function ServicesPage({ searchParams }) {
                 Book Your Appointment
               </h2>
               <p className="relative mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#4B3359] sm:text-base">
-                Choose your preferred service and reserve a time that suits your
-                schedule at our Zadeshwar, Bharuch studio.
+                Select your hair or facial service and request a time slot at
+                our Zadeshwar, Bharuch salon.
               </p>
               <div className="relative mt-8">
                 <Link

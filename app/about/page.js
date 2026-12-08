@@ -55,15 +55,14 @@ export default function AboutPage() {
 
             <HeroReveal delay={0.2}>
               <p className="mt-5 text-base leading-relaxed text-[#4B3359] sm:text-lg">
-                Welcome to {SALON_INFO.name} in Zadeshwar, Bharuch—a serene,
-                modern beauty space dedicated to thoughtful hair styling,
-                restorative hair care, relaxing scalp spa rituals, and tailored
-                treatments.
+                Located in Zadeshwar, Bharuch, {SALON_INFO.name} offers hair
+                cutting, styling, hair massage, spa, hair treatments, color,
+                cleanups, and facials in a clean, welcoming space.
               </p>
               <p className="mt-4 text-base leading-relaxed text-[#4B3359]">
-                Every session is centered on unhurried personal attention,
-                helping you feel comfortable in our studio and confident in a
-                refined, wearable look tailored to your natural hair.
+                Our goal is simple—listen to what you want, take proper care of
+                your hair and skin, and give you a neat, confident finish on
+                every visit.
               </p>
             </HeroReveal>
 
@@ -124,17 +123,16 @@ export default function AboutPage() {
           <div className="lg:col-span-7">
             <FadeIn delay={0.08}>
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#5E286D]">
-                Our Service Approach
+                How We Work
               </p>
               <h2 className="mt-3 font-serif text-3xl font-medium leading-tight text-[#5E286D] sm:text-4xl">
-                Hair Styling, Spa Care &amp; Treatments Tailored Around You
+                How We Care for Your Hair &amp; Skin
               </h2>
               <div className="mt-4 h-[1.5px] w-14 bg-[#AE7CAD]" />
               <p className="mt-6 text-base leading-relaxed text-[#4B3359]">
-                Great hair begins with listening. Before any cut, spa ritual,
-                treatment, or color service, we take time to understand your
-                hair texture, styling routine, and the look you want to carry
-                effortlessly beyond the salon chair.
+                Before starting any haircut, treatment, color, or facial, we
+                take a few minutes to understand your hair type, skin needs, and
+                the look you want to carry home.
               </p>
 
               <StaggerGroup className="mt-8 grid gap-5 sm:grid-cols-2">
@@ -168,10 +166,10 @@ export default function AboutPage() {
           <FadeIn>
             <div className="mx-auto max-w-2xl text-center">
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#5E286D]">
-                Inside the Studio
+                Our Services
               </p>
               <h2 className="mt-3 font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl">
-                Designed for Calm, Comfort &amp; Refined Care
+                Clean Service Across Every Category
               </h2>
             </div>
           </FadeIn>
@@ -193,8 +191,8 @@ export default function AboutPage() {
                     Hair Cut &amp; Styling
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-[#4B3359]">
-                    Balanced silhouettes, blowouts, and occasion finishes shaped
-                    for everyday movement.
+                    Haircuts, wash &amp; blow-dry, curls, and ironing for
+                    everyday or occasion looks.
                   </p>
                 </div>
               </div>
@@ -216,8 +214,8 @@ export default function AboutPage() {
                     Hair Massage &amp; Spa
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-[#4B3359]">
-                    Soothing scalp massage and hydrating spa rituals in a quiet,
-                    clean studio atmosphere.
+                    Oil massages and hair spa sessions to relax your scalp and
+                    keep hair soft.
                   </p>
                 </div>
               </div>
@@ -236,11 +234,11 @@ export default function AboutPage() {
                 </div>
                 <div className="p-6">
                   <h3 className="font-serif text-2xl text-[#5E286D]">
-                    Treatments &amp; Color
+                    Treatments, Color &amp; Facials
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-[#4B3359]">
-                    Nourishing hair treatments and seamless color &amp;
-                    highlights focused on glossy, healthy-looking hair.
+                    Protein, keratin, straightening, hair color, cleanups, and
+                    facial care under one roof.
                   </p>
                 </div>
               </div>

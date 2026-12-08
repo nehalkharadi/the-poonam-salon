@@ -33,8 +33,8 @@ export default function Footer() {
           <div className="mt-4 h-[1px] w-14 bg-[#AE7CAD]" />
 
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#E6E6FA]/85">
-            Thoughtful hair cutting, styling, relaxing hair spa rituals,
-            restorative treatments, and skin care in Zadeshwar, Bharuch.
+            Hair cutting, styling, hair spa, hair treatments, hair color,
+            cleanups, and facial services in Zadeshwar, Bharuch.
           </p>
         </div>
 

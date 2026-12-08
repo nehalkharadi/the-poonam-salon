@@ -73,15 +73,6 @@ export default function IntroSplash() {
             className="pointer-events-none absolute inset-3 rounded-2xl border border-[#AE7CAD]/55 sm:inset-8 sm:rounded-3xl"
           />
 
-          {/* Skip Button */}
-          <button
-            type="button"
-            onClick={() => setVisible(false)}
-            className="absolute right-5 top-5 z-10 rounded-full border border-[#5E286D]/40 bg-white/90 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#2A0E3C] backdrop-blur-xs transition hover:bg-[#5E286D] hover:text-[#E6E6FA] sm:right-12 sm:top-11 sm:px-4 sm:text-[11px]"
-          >
-            Skip
-          </button>
-
           {/* Animated Typography Centerpiece: THE POONAM SALON */}
           <div className="relative z-10 flex w-full max-w-4xl flex-col items-center px-2">
             {/* "THE" */}

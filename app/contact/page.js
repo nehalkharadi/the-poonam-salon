@@ -47,8 +47,8 @@ export default function ContactPage() {
 
           <HeroReveal delay={0.2}>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#4B3359] sm:text-lg">
-              Reach out with your hair care questions or visit us in Zadeshwar,
-              Bharuch.
+              Have a question or want to visit us? Reach out to{" "}
+              {SALON_INFO.name} in Zadeshwar, Bharuch.
             </p>
           </HeroReveal>
         </div>
@@ -106,8 +106,8 @@ export default function ContactPage() {
                 </div>
 
                 <p className="mt-4 text-sm leading-relaxed text-[#4B3359]">
-                  Start a direct WhatsApp conversation with{" "}
-                  {SALON_INFO.name} to inquire about our services.
+                  Message {SALON_INFO.name} directly on WhatsApp to ask about
+                  services or pricing.
                 </p>
 
                 <div className="mt-6">
@@ -147,8 +147,7 @@ export default function ContactPage() {
                 Ready for Your Next Look?
               </h2>
               <p className="relative mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#4B3359] sm:text-base">
-                Choose your preferred service and send an appointment request
-                online.
+                Choose your service and send an appointment request online.
               </p>
               <div className="relative mt-8">
                 <Link

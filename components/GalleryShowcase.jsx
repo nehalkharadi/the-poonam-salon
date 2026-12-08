@@ -115,10 +115,10 @@ export default function GalleryShowcase() {
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#5E286D]">
-                  Curated Lookbook
+                  Photo Highlights
                 </p>
                 <h2 className="mt-2 font-serif text-2xl font-medium text-[#5E286D] sm:text-3xl">
-                  Studio &amp; Style Highlights
+                  Salon &amp; Styling Highlights
                 </h2>
               </div>
 

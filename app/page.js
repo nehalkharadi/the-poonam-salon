@@ -80,9 +80,9 @@ export default function HomePage() {
 
             <HeroReveal delay={0.22}>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-[#E6E6FA] sm:text-lg">
-                Welcome to {SALON_INFO.name} in Zadeshwar, Bharuch—a serene
-                salon space crafted for precision hair styling, nourishing spa
-                care, restorative treatments, luminous color, and skin care.
+                Visit {SALON_INFO.name} in Zadeshwar, Bharuch for professional
+                haircuts, hair spa, keratin treatments, hair color, cleanups,
+                and facials.
               </p>
             </HeroReveal>
 
@@ -134,23 +134,22 @@ export default function HomePage() {
                 About Us
               </p>
               <h2 className="mt-3 font-serif text-3xl font-medium leading-tight text-[#5E286D] sm:text-4xl lg:text-[42px]">
-                Thoughtful Hair Care in the Heart of Zadeshwar
+                Professional Hair &amp; Beauty Care in Zadeshwar
               </h2>
               <div className="mt-4 h-[1.5px] w-14 bg-[#AE7CAD]" />
               <p className="mt-6 text-base leading-relaxed text-[#4B3359]">
-                At {SALON_INFO.name}, every visit is designed to feel calm,
-                personal, and unhurried. Recognized as{" "}
+                At {SALON_INFO.name}, we focus on giving every guest clean
+                service, honest advice, and results you feel confident wearing.
+                Known as{" "}
                 <strong className="font-medium text-[#5E286D]">
                   {SALON_INFO.tagline}
                 </strong>
-                , our studio blends refined aesthetic comfort with attentive
-                hair styling and facial rituals tailored to each guest.
+                , we offer complete hair and skin care under one roof.
               </p>
               <p className="mt-4 text-base leading-relaxed text-[#4B3359]">
-                Whether you are stopping by for a fresh cut, a relaxing hair spa
-                session, luminous color and highlights, or a refreshing facial
-                cleanup, we focus on healthy finish, effortless elegance, and
-                welcoming hospitality.
+                From a quick haircut or hair wash to hair spa, straightening,
+                color, and Lotus or organic facials, every service is done with
+                care and attention.
               </p>
               <div className="mt-8">
                 <Link
@@ -174,15 +173,11 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <div className="mx-auto max-w-2xl text-center">
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#5E286D]">
-                Curated Categories
-              </p>
-              <h2 className="mt-3 font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl">
-                Our Signature Services
+              <h2 className="font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl">
+                Our Services
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#4B3359]">
-                Discover focused hair care, styling, cleanups, and facial
-                treatments across our seven signature service categories.
+                Browse our hair care, styling, cleanup, and facial categories.
               </p>
             </div>
           </FadeIn>
@@ -203,13 +198,12 @@ export default function HomePage() {
                   Why Choose Us
                 </p>
                 <h2 className="mt-3 font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl">
-                  Designed Around Comfort, Style &amp; Care
+                  Why Visit Our Salon
                 </h2>
               </div>
               <p className="max-w-md text-sm leading-relaxed text-[#4B3359]">
-                Every detail at {SALON_INFO.name}—from our soothing blush-and-white
-                interiors to unhurried one-on-one consultations—is built around
-                your comfort.
+                Clean surroundings, friendly service, and care suited to what
+                your hair and skin actually need.
               </p>
             </div>
           </FadeIn>
@@ -247,14 +241,14 @@ export default function HomePage() {
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#5E286D]">
-                  Studio Lookbook
+                  Photo Gallery
                 </p>
                 <h2 className="mt-3 font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl">
                   Inside THE POONAM SALON
                 </h2>
               </div>
               <p className="text-xs uppercase tracking-[0.18em] text-[#5E286D]">
-                Style · Ambience · Finish
+                Hair · Skin · Salon
               </p>
             </div>
           </FadeIn>
@@ -280,13 +274,13 @@ export default function HomePage() {
               />
 
               <p className="relative text-xs font-semibold uppercase tracking-[0.24em] text-[#5E286D]">
-                Reserve Your Time
+                Book Online
               </p>
               <h2 className="relative mx-auto mt-3 max-w-2xl font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl lg:text-5xl">
-                Ready for Your Next Salon Refresh?
+                Ready for Your Next Salon Visit?
               </h2>
               <p className="relative mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#4B3359] sm:text-base">
-                Schedule your hair care, styling, cleanup, or facial ritual at{" "}
+                Pick your service and request an appointment time at{" "}
                 {SALON_INFO.name}.
               </p>
               <div className="relative mt-8">
