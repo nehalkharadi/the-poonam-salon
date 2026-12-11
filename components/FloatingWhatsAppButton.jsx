@@ -19,14 +19,9 @@ export default function FloatingWhatsAppButton() {
       transition={{ duration: 0.4, delay: 0.25 }}
       whileHover={{ y: -3, scale: 1.03 }}
       whileTap={{ scale: 0.97 }}
-      className="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2.5 rounded-full border border-[#AE7CAD]/60 bg-[#2A0E3C] p-2.5 pr-2.5 text-[#F6F5FD] shadow-[0_14px_34px_-10px_rgba(42,14,60,0.45)] transition-colors hover:bg-[#5E286D] sm:bottom-6 sm:right-6 sm:py-2.5 sm:pl-2.5 sm:pr-4"
+      className="fixed bottom-4 right-4 z-40 inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-white/85 bg-[#25D366] text-white shadow-[0_12px_28px_-6px_rgba(37,211,102,0.55)] transition-colors hover:bg-[#1EBE5D] sm:bottom-6 sm:right-6 sm:h-14 sm:w-14"
     >
-      <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xs">
-        <WhatsAppIcon className="h-5 w-5" />
-      </span>
-      <span className="hidden text-xs font-semibold uppercase tracking-[0.14em] sm:inline">
-        WhatsApp
-      </span>
+      <WhatsAppIcon className="h-6 w-6 sm:h-7 sm:w-7" />
     </motion.a>
   );
 }
