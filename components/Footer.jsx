@@ -107,18 +107,23 @@ export default function Footer() {
 
       {/* Bottom Copyright Bar */}
       <div className="border-t border-[#5E286D]/70 bg-[#2A0E3C] px-4 py-5 text-center text-xs tracking-wide text-[#E6E6FA]/80">
-        <p>{`© 2026 ${SALON_INFO.name}. All Rights Reserved.`}</p>
-        <p className="mt-1.5 text-[11px] text-[#D2C4E3]/85">
-          Designed &amp; Developed by{" "}
-          <a
-            href="https://nk-technology.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-[#E6E6FA] underline decoration-[#AE7CAD]/80 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
-          >
-            NK Technologies
-          </a>
-        </p>
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-3 gap-y-1.5">
+          <span>{`© 2026 ${SALON_INFO.name}. All Rights Reserved.`}</span>
+          <span aria-hidden="true" className="hidden text-[#AE7CAD]/70 sm:inline">
+            |
+          </span>
+          <span className="text-[#D2C4E3]/90">
+            Designed &amp; Developed by{" "}
+            <a
+              href="https://nk-technology.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#E6E6FA] underline decoration-[#AE7CAD]/80 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
+            >
+              NK Technologies
+            </a>
+          </span>
+        </div>
       </div>
     </footer>
   );
