@@ -1,37 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210" fill="none">
   <defs>
-    <linearGradient id="goldStackedLight" x1="140" y1="16" x2="220" y2="96" gradientUnits="userSpaceOnUse">
+    <linearGradient id="goldStackedLight" x1="150" y1="16" x2="230" y2="96" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#D6B170"/>
       <stop offset="50%" stop-color="#B38641"/>
       <stop offset="100%" stop-color="#8A6327"/>
     </linearGradient>
   </defs>
-  <g transform="translate(140, 14)">
-    <path
-      d="M13.5 53.5A30.5 30.5 0 1 1 66.5 53.5"
-      stroke="url(#goldStackedLight)"
-      stroke-width="1.2"
-      stroke-linecap="round"
-      opacity="0.7"
-    />
-    <path
-      d="M23 68C18 50 17 30 27 17C36 6 56 8 62.5 22C67 32.5 59.5 44.5 45 46.5C37 47.5 32 45 30 43C34 43 39 44 45 42C55 40 59.5 31 56 23C51 13.5 37 12.5 30 21.5C23 31 23 50 25 68Z"
-      fill="url(#goldStackedLight)"
-    />
-    <path
-      d="M28.5 32C32 21 47 18.5 51 27C54 34 43.5 40 39 48C35.5 55.5 44 64.5 57 67.5C47 62 40.5 55 43.5 48C47 41 58 35 55 25C50 14.5 32.5 17 28.5 32Z"
-      fill="url(#goldStackedLight)"
-    />
-    <path
-      d="M29.5 67C28.5 57.5 32.5 51.5 36.5 53.5C40.5 55.5 41.5 63 48 67.5C43 61 42 52 37 49.5C31 46.5 26.5 55 29.5 67Z"
-      fill="url(#goldStackedLight)"
-      opacity="0.9"
-    />
+  <g transform="translate(150, 14)">
+    <path d="M13.5 53.5A30.5 30.5 0 1 1 66.5 53.5" stroke="url(#goldStackedLight)" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+    <path d="M23 68C18 50 17 30 27 17C36 6 56 8 62.5 22C67 32.5 59.5 44.5 45 46.5C37 47.5 32 45 30 43C34 43 39 44 45 42C55 40 59.5 31 56 23C51 13.5 37 12.5 30 21.5C23 31 23 50 25 68Z" fill="url(#goldStackedLight)"/>
+    <path d="M28.5 32C32 21 47 18.5 51 27C54 34 43.5 40 39 48C35.5 55.5 44 64.5 57 67.5C47 62 40.5 55 43.5 48C47 41 58 35 55 25C50 14.5 32.5 17 28.5 32Z" fill="url(#goldStackedLight)"/>
+    <path d="M29.5 67C28.5 57.5 32.5 51.5 36.5 53.5C40.5 55.5 41.5 63 48 67.5C43 61 42 52 37 49.5C31 46.5 26.5 55 29.5 67Z" fill="url(#goldStackedLight)" opacity="0.9"/>
   </g>
-  <text x="180" y="110" text-anchor="middle" fill="#9E7639" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="6" font-weight="600">THE</text>
-  <text x="180" y="144" text-anchor="middle" fill="#171413" font-family="Georgia, 'Times New Roman', serif" font-size="36" letter-spacing="6.5" font-weight="500">POONAM</text>
-  <line x1="72" y1="158" x2="136" y2="158" stroke="#C59B57" stroke-width="0.9" opacity="0.75"/>
-  <text x="180" y="162" text-anchor="middle" fill="#433A36" font-family="system-ui, -apple-system, sans-serif" font-size="12" letter-spacing="6.5" font-weight="500">SALON</text>
-  <line x1="224" y1="158" x2="288" y2="158" stroke="#C59B57" stroke-width="0.9" opacity="0.75"/>
-  <text x="180" y="186" text-anchor="middle" fill="#6E5F55" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" letter-spacing="2.4" font-weight="500">BHARUCH NO.01 PROFESSIONAL SALON</text>
+  <text x="190" y="110" text-anchor="middle" fill="#9E7639" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="4" font-weight="600">The</text>
+  <text x="190" y="144" text-anchor="middle" fill="#171413" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="3" font-weight="500">Poonam</text>
+  <line x1="68" y1="158" x2="128" y2="158" stroke="#C59B57" stroke-width="0.9" opacity="0.75"/>
+  <text x="190" y="162" text-anchor="middle" fill="#433A36" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="3.5" font-weight="500">Hair Salon</text>
+  <line x1="252" y1="158" x2="312" y2="158" stroke="#C59B57" stroke-width="0.9" opacity="0.75"/>
+  <text x="190" y="186" text-anchor="middle" fill="#6E5F55" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" letter-spacing="2.2" font-weight="500">BHARUCH NO.01 PROFESSIONAL SALON</text>
 </svg>

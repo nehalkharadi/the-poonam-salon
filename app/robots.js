@@ -1,13 +1,15 @@
-export default function robots() {
-  const baseUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://thepoonamsalon.vercel.app";
+import { SITE_URL } from "@/lib/seo";
 
+export default function robots() {
   return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-      disallow: "/api/",
-    },
-    sitemap: `${baseUrl}/sitemap.xml`,
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/api/", "/book"],
+      },
+    ],
+    sitemap: `${SITE_URL}/sitemap.xml`,
+    host: SITE_URL,
   };
 }

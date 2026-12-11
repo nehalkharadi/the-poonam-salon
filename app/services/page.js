@@ -3,20 +3,28 @@ import { Calendar, Sparkles } from "lucide-react";
 import { FadeIn, HeroReveal } from "@/components/MotionPrimitives";
 import FullServicesCatalog from "@/components/FullServicesCatalog";
 import { SALON_INFO } from "@/data/salonData";
+import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "Our Services",
-  description: `Discover professional hair care, styling and treatment services at ${SALON_INFO.name}.`,
-  alternates: {
-    canonical: "/services",
-  },
-  openGraph: {
-    title: `Our Services | ${SALON_INFO.name}`,
-    description: `Discover Hair Cut & Styling, Hair Massage & Spa, Hair Treatments, Hair Color & Highlights, Cleanup, Lotus Facial, and Organic Facial at ${SALON_INFO.name}.`,
-    url: "/services",
-    type: "website",
-  },
-};
+export const metadata = buildPageMetadata({
+  title: "Services & Prices — Hair Cut, Hair Spa & Facial in Bharuch",
+  description:
+    "Explore hair cut in Bharuch, hair spa in Bharuch, keratin treatments, highlights, cleanups, and Lotus or organic facial in Bharuch at The Poonam Hair Salon.",
+  path: "/services",
+  keywords: [
+    "Hair Cut Price Bharuch",
+    "Hair Spa Price Bharuch",
+    "Keratin Treatment Bharuch",
+    "Lotus Facial Bharuch",
+    "Organic Facial Bharuch",
+  ],
+  ogImageAlt:
+    "Hair Cut, Hair Spa, Hair Treatments & Facials at The Poonam Hair Salon in Bharuch",
+});
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "Services", path: "/services" },
+]);
 
 export default async function ServicesPage({ searchParams }) {
   const params = await searchParams;
@@ -43,8 +51,9 @@ export default async function ServicesPage({ searchParams }) {
 
           <HeroReveal delay={0.2}>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#4B3359] sm:text-lg">
-              Discover professional hair care, styling and treatment services at{" "}
-              {SALON_INFO.name}.
+              Discover professional hair care, hair spa, styling, hair
+              treatments, hair color, cleanups, and facial services at{" "}
+              {SALON_INFO.name} in Zadeshwar, Bharuch.
             </p>
           </HeroReveal>
         </div>
@@ -67,7 +76,7 @@ export default async function ServicesPage({ searchParams }) {
                 className="pointer-events-none absolute -bottom-14 -left-14 h-52 w-52 rounded-full border border-[#AE7CAD]/30"
               />
 
-              <p className="relative text-xs font-semibold uppercase tracking-[0.22em] text-[#5E286D]">
+              <p className="relative text-xs font-semibold tracking-[0.16em] text-[#5E286D]">
                 {SALON_INFO.name}
               </p>
               <h2 className="relative mx-auto mt-3 max-w-2xl font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl">
@@ -90,6 +99,10 @@ export default async function ServicesPage({ searchParams }) {
           </FadeIn>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
     </div>
   );
 }

@@ -1,10 +1,10 @@
 /**
- * Central brand and service catalog data for THE POONAM SALON.
+ * Central brand and service catalog data for The Poonam Hair Salon.
  * Only confirmed brand details, categories, services, and prices are stored here.
  */
 
 export const SALON_INFO = {
-  name: "THE POONAM SALON",
+  name: "The Poonam Hair Salon",
   tagline: "Bharuch No.01 Professional Salon",
   address: "G-39, Rang Complex INOX, Zadeshwar, Bharuch, Gujarat, India.",
   mapsUrl:
@@ -18,7 +18,7 @@ export const SERVICE_CATEGORIES = [
     shortDesc:
       "Clean haircuts, wash & blow-dry, curls, and ironing styled to suit your face shape and daily look.",
     image: "/images/service-haircut.jpg",
-    imageAlt: "Hair cut and blow-dry styling at THE POONAM SALON",
+    imageAlt: "Hair cut and blow-dry styling at The Poonam Hair Salon in Zadeshwar, Bharuch",
     services: [
       {
         id: "hair-cut",
@@ -64,7 +64,7 @@ export const SERVICE_CATEGORIES = [
     shortDesc:
       "Relaxing oil massages and hair spa sessions that nourish your scalp and leave your hair soft and smooth.",
     image: "/images/service-massage.jpg",
-    imageAlt: "Hair massage and hair spa room at THE POONAM SALON",
+    imageAlt: "Hair massage and hair spa care room at The Poonam Hair Salon in Bharuch",
     services: [
       {
         id: "basic-oil-massage",
@@ -98,7 +98,7 @@ export const SERVICE_CATEGORIES = [
     shortDesc:
       "Hair fall care, protein, keratin, and straightening treatments to improve hair strength, shine, and smoothness.",
     image: "/images/service-treatments.jpg",
-    imageAlt: "Smooth hair following a professional hair treatment",
+    imageAlt: "Smooth, glossy hair after a keratin and protein hair treatment at The Poonam Hair Salon in Bharuch",
     services: [
       {
         id: "dandruff-hair-fall-treatment",
@@ -138,7 +138,7 @@ export const SERVICE_CATEGORIES = [
     shortDesc:
       "Root touch-ups, global hair color, highlights, and balayage shades applied with care for even, rich color.",
     image: "/images/service-color.jpg",
-    imageAlt: "Hair color and highlights styling at THE POONAM SALON",
+    imageAlt: "Hair color, global shades, and balayage highlights at The Poonam Hair Salon in Zadeshwar, Bharuch",
     services: [
       {
         id: "root-touch-up",
@@ -178,7 +178,7 @@ export const SERVICE_CATEGORIES = [
     shortDesc:
       "Skin cleanups to remove dirt, tan, and dullness while keeping your skin fresh, clean, and glowing.",
     image: "/images/service-cleanup.jpg",
-    imageAlt: "Facial cleanup setup at THE POONAM SALON",
+    imageAlt: "Facial and skin cleanup setup at The Poonam Hair Salon in Zadeshwar, Bharuch",
     services: [
       {
         id: "cleanup-lotus",
@@ -223,7 +223,7 @@ export const SERVICE_CATEGORIES = [
     shortDesc:
       "Lotus facial treatments suited for dry, oily, or combination skin to improve glow, hydration, and skin tone.",
     image: "/images/service-lotus-facial.jpg",
-    imageAlt: "Lotus facial care room at THE POONAM SALON",
+    imageAlt: "Lotus facial treatment room at The Poonam Hair Salon in Bharuch",
     services: [
       {
         id: "lotus-hydravital-facial",
@@ -280,7 +280,7 @@ export const SERVICE_CATEGORIES = [
     shortDesc:
       "Gentle organic facials for deep hydration, acne care, and balanced oil control.",
     image: "/images/gallery-2.jpg",
-    imageAlt: "Organic facial care products at THE POONAM SALON",
+    imageAlt: "Organic facial care products and tools at The Poonam Hair Salon in Zadeshwar, Bharuch",
     services: [
       {
         id: "organic-hydra-bath",
@@ -342,25 +342,25 @@ export const GALLERY_ITEMS = [
   {
     id: "gallery-1",
     src: "/images/gallery-1.jpg",
-    alt: "Reception waiting lounge at THE POONAM SALON",
+    alt: "Reception waiting lounge at The Poonam Hair Salon in Zadeshwar, Bharuch",
     caption: "Salon Lounge",
   },
   {
     id: "gallery-2",
     src: "/images/gallery-2.jpg",
-    alt: "Hair styling brushes and care products at THE POONAM SALON",
+    alt: "Hair styling brushes and skin care products at The Poonam Hair Salon in Bharuch",
     caption: "Salon Tools",
   },
   {
     id: "gallery-3",
     src: "/images/gallery-3.jpg",
-    alt: "Hair styling and wave finishing at THE POONAM SALON",
+    alt: "Hair styling and soft wave finishing at The Poonam Hair Salon in Zadeshwar, Bharuch",
     caption: "Hair Styling",
   },
   {
     id: "gallery-4",
     src: "/images/gallery-4.jpg",
-    alt: "Finished occasion hairstyle with soft waves",
+    alt: "Finished occasion hairstyle with soft waves at The Poonam Hair Salon",
     caption: "Finished Look",
   },
 ];
@@ -369,7 +369,7 @@ export const STUDIO_GALLERY = [
   {
     id: "studio-interior",
     src: "/images/hero-salon.jpg",
-    alt: "Interior view of THE POONAM SALON",
+    alt: "Interior view of The Poonam Hair Salon in Zadeshwar, Bharuch",
     title: "Salon Interior",
     category: "Ambience",
     layout: "landscape",
@@ -377,7 +377,7 @@ export const STUDIO_GALLERY = [
   {
     id: "studio-lounge",
     src: "/images/gallery-1.jpg",
-    alt: "Waiting lounge seating at THE POONAM SALON",
+    alt: "Waiting lounge seating at The Poonam Hair Salon in Zadeshwar, Bharuch",
     title: "Reception Lounge",
     category: "Ambience",
     layout: "portrait",
@@ -385,7 +385,7 @@ export const STUDIO_GALLERY = [
   {
     id: "hairstyling-blowout",
     src: "/images/service-haircut.jpg",
-    alt: "Hair cut and blow-dry styling",
+    alt: "Precision hair cut and blow-dry styling at The Poonam Hair Salon in Bharuch",
     title: "Hair Cut & Styling",
     category: "Hair Styling",
     layout: "landscape",
@@ -393,7 +393,7 @@ export const STUDIO_GALLERY = [
   {
     id: "occasion-waves",
     src: "/images/gallery-4.jpg",
-    alt: "Soft waves hairstyle with hair clip",
+    alt: "Soft waves hairstyle with decorative clip at The Poonam Hair Salon",
     title: "Occasion Hair Look",
     category: "Hair Styling",
     layout: "portrait",
@@ -401,7 +401,7 @@ export const STUDIO_GALLERY = [
   {
     id: "color-highlights",
     src: "/images/service-color.jpg",
-    alt: "Hair color and highlights in soft waves",
+    alt: "Glossy hair color and highlights in soft waves at The Poonam Hair Salon in Bharuch",
     title: "Hair Color & Highlights",
     category: "Color Inspiration",
     layout: "landscape",
@@ -409,7 +409,7 @@ export const STUDIO_GALLERY = [
   {
     id: "styling-corner",
     src: "/images/about-salon.jpg",
-    alt: "Styling chair and mirror station at THE POONAM SALON",
+    alt: "Styling chair and mirror station at The Poonam Hair Salon in Zadeshwar, Bharuch",
     title: "Styling Station",
     category: "Ambience",
     layout: "portrait",
@@ -417,7 +417,7 @@ export const STUDIO_GALLERY = [
   {
     id: "hair-spa-ritual",
     src: "/images/service-massage.jpg",
-    alt: "Hair massage and spa room",
+    alt: "Relaxing hair massage and spa room at The Poonam Hair Salon in Bharuch",
     title: "Hair Massage & Spa",
     category: "Spa & Treatments",
     layout: "landscape",
@@ -425,7 +425,7 @@ export const STUDIO_GALLERY = [
   {
     id: "smooth-treatment",
     src: "/images/service-treatments.jpg",
-    alt: "Smooth hair after salon treatment",
+    alt: "Smooth hair finish after professional salon hair treatment in Bharuch",
     title: "Hair Treatment Finish",
     category: "Spa & Treatments",
     layout: "landscape",

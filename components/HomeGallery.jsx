@@ -10,7 +10,7 @@ import {
   useReducedMotion,
 } from "framer-motion";
 import { ArrowRight } from "lucide-react";
-import { GALLERY_ITEMS } from "@/data/salonData";
+import { GALLERY_ITEMS, SALON_INFO } from "@/data/salonData";
 
 function StickyGalleryCard({ item, index, total, progress, prefersReducedMotion }) {
   const targetScale = 1 - (total - 1 - index) * 0.04;
@@ -44,8 +44,8 @@ function StickyGalleryCard({ item, index, total, progress, prefersReducedMotion 
 
           <figcaption className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 p-4 text-[#F6F5FD] sm:gap-4 sm:p-7">
             <div>
-              <span className="block text-[9px] font-semibold uppercase tracking-[0.2em] text-[#D2C4E3] sm:text-[10px]">
-                THE POONAM SALON
+              <span className="block text-[10px] font-semibold tracking-[0.12em] text-[#D2C4E3] sm:text-xs">
+                {SALON_INFO.name}
               </span>
               <span className="mt-0.5 block font-serif text-xl tracking-wide sm:mt-1 sm:text-3xl">
                 {item.caption}

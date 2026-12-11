@@ -1,41 +1,42 @@
+import { SITE_URL } from "@/lib/seo";
+
 export default function sitemap() {
-  const baseUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://thepoonamsalon.vercel.app";
+  const lastModified = new Date();
 
   return [
     {
-      url: baseUrl,
-      lastModified: new Date(),
+      url: SITE_URL,
+      lastModified,
       changeFrequency: "weekly",
       priority: 1,
     },
     {
-      url: `${baseUrl}/services`,
-      lastModified: new Date(),
+      url: `${SITE_URL}/services`,
+      lastModified,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/about`,
-      lastModified: new Date(),
+      url: `${SITE_URL}/about`,
+      lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/gallery`,
-      lastModified: new Date(),
+      url: `${SITE_URL}/gallery`,
+      lastModified,
       changeFrequency: "weekly",
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/contact`,
-      lastModified: new Date(),
+      url: `${SITE_URL}/contact`,
+      lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/book-appointment`,
-      lastModified: new Date(),
+      url: `${SITE_URL}/book-appointment`,
+      lastModified,
       changeFrequency: "weekly",
       priority: 0.9,
     },

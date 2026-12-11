@@ -25,7 +25,7 @@ export default function Navbar() {
         {/* Custom Salon Logo */}
         <Link
           href="/"
-          aria-label="THE POONAM SALON — Home"
+          aria-label="The Poonam Hair Salon — Home"
           className="group flex shrink-0 items-center"
         >
           <BrandLogo variant="header" animated priority />

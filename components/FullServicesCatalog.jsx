@@ -63,6 +63,7 @@ export default function FullServicesCatalog({ highlightCategory = "" }) {
                       src={category.image}
                       alt={category.imageAlt}
                       fill
+                      priority={categoryIndex === 0}
                       sizes="(max-width: 1024px) 100vw, 360px"
                       className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                     />

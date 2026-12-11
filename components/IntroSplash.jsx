@@ -7,7 +7,7 @@ import { SALON_INFO } from "@/data/salonData";
 
 const INTRO_DURATION_MS = 2800;
 const EASE_LUXURY = [0.22, 1, 0.36, 1];
-const POONAM_LETTERS = ["P", "O", "O", "N", "A", "M"];
+const POONAM_LETTERS = ["P", "o", "o", "n", "a", "m"];
 
 export default function IntroSplash() {
   const pathname = usePathname();
@@ -52,7 +52,7 @@ export default function IntroSplash() {
           }}
           role="dialog"
           aria-modal="true"
-          aria-label="Welcome to THE POONAM SALON"
+          aria-label={`Welcome to ${SALON_INFO.name}`}
           className="fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden bg-gradient-to-b from-[#E6E6FA] via-[#F2F2FC] to-[#E6E6FA] px-4 text-center"
         >
           {/* Soft Ambient Lavender & Plum Aura */}
@@ -73,22 +73,22 @@ export default function IntroSplash() {
             className="pointer-events-none absolute inset-3 rounded-2xl border border-[#AE7CAD]/55 sm:inset-8 sm:rounded-3xl"
           />
 
-          {/* Animated Typography Centerpiece: THE POONAM SALON */}
+          {/* Animated Typography Centerpiece: The Poonam Hair Salon */}
           <div className="relative z-10 flex w-full max-w-4xl flex-col items-center px-2">
-            {/* "THE" */}
+            {/* "The" */}
             <motion.span
-              initial={{ opacity: 0, y: 12, letterSpacing: "0.22em" }}
-              animate={{ opacity: 1, y: 0, letterSpacing: "0.38em" }}
+              initial={{ opacity: 0, y: 12, letterSpacing: "0.14em" }}
+              animate={{ opacity: 1, y: 0, letterSpacing: "0.28em" }}
               transition={{ duration: 0.75, delay: 0.1, ease: EASE_LUXURY }}
-              className="pl-[0.38em] font-serif text-lg font-semibold uppercase text-[#5E286D] min-[375px]:text-xl sm:text-2xl md:text-3xl"
+              className="pl-[0.28em] font-serif text-lg font-semibold text-[#5E286D] min-[375px]:text-xl sm:text-2xl md:text-3xl"
             >
-              THE
+              The
             </motion.span>
 
-            {/* "POONAM" — Staggered Masked Letter-by-Letter Reveal */}
+            {/* "Poonam" — Staggered Masked Letter-by-Letter Reveal */}
             <p
-              aria-label="THE POONAM SALON"
-              className="mt-2 flex items-center justify-center gap-[0.1em] overflow-hidden py-2 font-serif text-[38px] font-semibold text-[#2A0E3C] min-[375px]:text-5xl sm:gap-[0.18em] sm:text-7xl md:text-8xl"
+              aria-label={SALON_INFO.name}
+              className="mt-2 flex items-center justify-center gap-[0.06em] overflow-hidden py-2 font-serif text-[42px] font-semibold text-[#2A0E3C] min-[375px]:text-5xl sm:gap-[0.12em] sm:text-7xl md:text-8xl"
             >
               {POONAM_LETTERS.map((letter, index) => (
                 <motion.span
@@ -110,7 +110,7 @@ export default function IntroSplash() {
               ))}
             </p>
 
-            {/* "SALON" with Expanding Pastel Plum Hairlines */}
+            {/* "Hair Salon" with Expanding Pastel Plum Hairlines */}
             <div className="mt-2.5 flex items-center justify-center gap-3 sm:mt-3 sm:gap-6">
               <motion.span
                 initial={{ scaleX: 0 }}
@@ -119,12 +119,12 @@ export default function IntroSplash() {
                 className="h-[1.5px] w-7 origin-right bg-[#AE7CAD] min-[375px]:w-10 sm:w-24"
               />
               <motion.span
-                initial={{ opacity: 0, letterSpacing: "0.24em" }}
-                animate={{ opacity: 1, letterSpacing: "0.42em" }}
+                initial={{ opacity: 0, letterSpacing: "0.14em" }}
+                animate={{ opacity: 1, letterSpacing: "0.26em" }}
                 transition={{ duration: 0.85, delay: 0.78, ease: EASE_LUXURY }}
-                className="pl-[0.42em] font-sans text-xs font-semibold uppercase text-[#5E286D] min-[375px]:text-sm sm:text-base md:text-lg"
+                className="pl-[0.26em] font-serif text-base font-medium text-[#5E286D] min-[375px]:text-lg sm:text-xl md:text-2xl"
               >
-                SALON
+                Hair Salon
               </motion.span>
               <motion.span
                 initial={{ scaleX: 0 }}
@@ -139,7 +139,7 @@ export default function IntroSplash() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 1.15, ease: EASE_LUXURY }}
-              className="mt-4 pl-[0.18em] text-[10px] font-semibold uppercase tracking-[0.18em] text-[#5E286D] sm:mt-5 sm:pl-[0.22em] sm:text-xs sm:tracking-[0.22em]"
+              className="mt-4 pl-[0.14em] text-[10px] font-semibold uppercase tracking-[0.18em] text-[#5E286D] sm:mt-5 sm:pl-[0.18em] sm:text-xs sm:tracking-[0.2em]"
             >
               {SALON_INFO.tagline}
             </motion.p>

@@ -16,20 +16,24 @@ import {
   StaggerItem,
 } from "@/components/MotionPrimitives";
 import { SALON_INFO, WHY_CHOOSE_US } from "@/data/salonData";
+import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "About Us",
-  description: `Learn about ${SALON_INFO.name} (${SALON_INFO.tagline}) — our salon philosophy, hair care approach, and Zadeshwar, Bharuch studio.`,
-  alternates: {
-    canonical: "/about",
-  },
-  openGraph: {
-    title: `About Us | ${SALON_INFO.name}`,
-    description: `Learn about ${SALON_INFO.name} (${SALON_INFO.tagline}) in Zadeshwar, Bharuch.`,
-    url: "/about",
-    type: "website",
-  },
-};
+export const metadata = buildPageMetadata({
+  title: "About Us — Professional Salon in Zadeshwar, Bharuch",
+  description:
+    "Learn about The Poonam Hair Salon (Bharuch No.01 Professional Salon) in Zadeshwar, Bharuch — offering hair cuts, hair spa, hair treatments, and facials.",
+  path: "/about",
+  keywords: [
+    "About The Poonam Hair Salon",
+    "Professional Salon in Zadeshwar Bharuch",
+  ],
+  ogImageAlt: "About The Poonam Hair Salon in Zadeshwar, Bharuch",
+});
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "About Us", path: "/about" },
+]);
 
 const APPROACH_ICONS = [Scissors, Sparkles, Heart, ShieldCheck];
 
@@ -55,9 +59,10 @@ export default function AboutPage() {
 
             <HeroReveal delay={0.2}>
               <p className="mt-5 text-base leading-relaxed text-[#4B3359] sm:text-lg">
-                Located in Zadeshwar, Bharuch, {SALON_INFO.name} offers hair
-                cutting, styling, hair massage, spa, hair treatments, color,
-                cleanups, and facials in a clean, welcoming space.
+                Located in Zadeshwar, Bharuch, {SALON_INFO.name} is a dedicated
+                hair and beauty salon offering hair cutting, styling, hair
+                massage, hair spa, hair treatments, hair color, cleanups, and
+                facials in a clean, welcoming space.
               </p>
               <p className="mt-4 text-base leading-relaxed text-[#4B3359]">
                 Our goal is simple—listen to what you want, take proper care of
@@ -91,7 +96,7 @@ export default function AboutPage() {
               <div className="relative h-full w-full overflow-hidden rounded-2xl">
                 <Image
                   src="/images/hero-salon.jpg"
-                  alt="THE POONAM SALON interior with blush cream seating, white marble, and rose-gold mirrors"
+                  alt="The Poonam Hair Salon interior in Zadeshwar, Bharuch with stylish mirrors and seating"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 560px"
@@ -111,7 +116,7 @@ export default function AboutPage() {
               <div className="relative h-full w-full overflow-hidden rounded-t-[128px] rounded-b-2xl sm:rounded-t-[188px]">
                 <Image
                   src="/images/about-salon.jpg"
-                  alt="Styling station at THE POONAM SALON with blush chair and rose-gold mirror"
+                  alt="Styling chair and mirror station at The Poonam Hair Salon in Zadeshwar, Bharuch"
                   fill
                   sizes="(max-width: 1024px) 100vw, 440px"
                   className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
@@ -180,7 +185,7 @@ export default function AboutPage() {
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
                     src="/images/service-haircut.jpg"
-                    alt="Precision hair styling and blowout care"
+                    alt="Precision hair cut and blow-dry styling at The Poonam Hair Salon in Bharuch"
                     fill
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
@@ -203,7 +208,7 @@ export default function AboutPage() {
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
                     src="/images/service-massage.jpg"
-                    alt="Calming hair massage and spa care suite"
+                    alt="Hair massage and hair spa suite at The Poonam Hair Salon in Zadeshwar, Bharuch"
                     fill
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
@@ -226,7 +231,7 @@ export default function AboutPage() {
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
                     src="/images/service-color.jpg"
-                    alt="Glossy hair color and dimensional highlights"
+                    alt="Hair color, highlights, and hair treatment care in Bharuch at The Poonam Hair Salon"
                     fill
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
@@ -253,7 +258,7 @@ export default function AboutPage() {
                   <MapPin className="h-5 w-5" />
                 </span>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#5E286D]">
+                  <p className="text-xs font-semibold tracking-[0.14em] text-[#5E286D]">
                     Visit {SALON_INFO.name}
                   </p>
                   <p className="mt-1 font-serif text-xl text-[#5E286D]">
@@ -281,6 +286,10 @@ export default function AboutPage() {
           </FadeIn>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
     </div>
   );
 }

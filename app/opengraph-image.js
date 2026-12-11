@@ -1,8 +1,6 @@
-import fs from "node:fs";
-import path from "node:path";
 import { ImageResponse } from "next/og";
 
-export const alt = "THE POONAM SALON — Bharuch No.01 Professional Salon";
+export const alt = "The Poonam Hair Salon — Bharuch No.01 Professional Salon";
 export const size = {
   width: 1200,
   height: 630,
@@ -10,10 +8,6 @@ export const size = {
 export const contentType = "image/png";
 
 export default function OpenGraphImage() {
-  const logoPath = path.join(process.cwd(), "public", "images", "poonam-logo.png");
-  const logoBase64 = fs.readFileSync(logoPath).toString("base64");
-  const logoDataUri = `data:image/png;base64,${logoBase64}`;
-
   return new ImageResponse(
     (
       <div
@@ -25,7 +19,7 @@ export default function OpenGraphImage() {
           alignItems: "center",
           justifyContent: "space-between",
           backgroundColor: "#F6F5FD",
-          padding: "48px 64px",
+          padding: "44px 64px",
           border: "16px solid #AE7CAD",
         }}
       >
@@ -40,7 +34,7 @@ export default function OpenGraphImage() {
           <span
             style={{
               fontSize: 20,
-              letterSpacing: "0.22em",
+              letterSpacing: "0.18em",
               textTransform: "uppercase",
               color: "#5E286D",
               fontWeight: 600,
@@ -51,7 +45,7 @@ export default function OpenGraphImage() {
           <span
             style={{
               fontSize: 18,
-              letterSpacing: "0.18em",
+              letterSpacing: "0.16em",
               textTransform: "uppercase",
               color: "#AE7CAD",
             }}
@@ -60,16 +54,73 @@ export default function OpenGraphImage() {
           </span>
         </div>
 
-        <img
-          src={logoDataUri}
-          width={560}
-          height={355}
-          alt="THE POONAM SALON Logo"
+        {/* Preserved Logo Card Design with Updated Name: The Poonam Hair Salon */}
+        <div
           style={{
-            borderRadius: 20,
-            objectFit: "contain",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "center",
+            backgroundColor: "#FCF4F2",
+            border: "3px solid #C18879",
+            borderRadius: 24,
+            padding: "32px 72px",
           }}
-        />
+        >
+          <span
+            style={{
+              fontSize: 24,
+              color: "#C18879",
+              letterSpacing: "0.24em",
+              fontWeight: 600,
+            }}
+          >
+            The
+          </span>
+          <span
+            style={{
+              fontSize: 82,
+              color: "#521D3D",
+              fontWeight: 700,
+              letterSpacing: "0.06em",
+              lineHeight: 1.05,
+              marginTop: 6,
+            }}
+          >
+            Poonam
+          </span>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: 18,
+              marginTop: 14,
+            }}
+          >
+            <div style={{ width: 96, height: 2, backgroundColor: "#C18879" }} />
+            <span
+              style={{
+                fontSize: 30,
+                color: "#521D3D",
+                letterSpacing: "0.22em",
+                fontWeight: 600,
+              }}
+            >
+              Hair Salon
+            </span>
+            <div style={{ width: 96, height: 2, backgroundColor: "#C18879" }} />
+          </div>
+          <span
+            style={{
+              fontSize: 17,
+              color: "#C18879",
+              letterSpacing: "0.24em",
+              marginTop: 14,
+            }}
+          >
+            Hair · Skin · Beauty
+          </span>
+        </div>
 
         <div
           style={{

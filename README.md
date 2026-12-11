@@ -1,6 +1,6 @@
-# THE POONAM SALON
+# The Poonam Hair Salon
 
-Official website for **THE POONAM SALON** (*Bharuch No.01 Professional Salon*), built with **Next.js 16 (App Router)**, **JavaScript**, **Tailwind CSS v4**, **Framer Motion**, **Supabase**, and **WhatsApp Business Cloud API**, ready for **Vercel** deployment via **GitHub**.
+Official website for **The Poonam Hair Salon** (*Bharuch No.01 Professional Salon*), built with **Next.js 16 (App Router)**, **JavaScript**, **Tailwind CSS v4**, **Framer Motion**, **Supabase**, and **WhatsApp Business Cloud API**, ready for **Vercel** deployment via **GitHub**.
 
 ## Completed Pages
 
@@ -16,7 +16,7 @@ Official website for **THE POONAM SALON** (*Bharuch No.01 Professional Salon*), 
 Copy `.env.example` to `.env.local` locally and configure these in **Vercel → Project Settings → Environment Variables**:
 
 ### Site & SEO
-- `NEXT_PUBLIC_SITE_URL` — Production domain (e.g. `https://thepoonamsalon.vercel.app`)
+- `NEXT_PUBLIC_SITE_URL` — Production domain (e.g. `https://thepoonamsalon.shop`)
 
 ### Supabase
 - `NEXT_PUBLIC_SUPABASE_URL` — Supabase project URL

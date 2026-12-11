@@ -18,24 +18,21 @@ import {
 import ServiceMenu from "@/components/ServiceMenu";
 import HomeGallery from "@/components/HomeGallery";
 import { SALON_INFO, WHY_CHOOSE_US } from "@/data/salonData";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: {
-    absolute: "THE POONAM SALON | Professional Hair Salon in Bharuch",
-  },
+export const metadata = buildPageMetadata({
+  absoluteTitle:
+    "The Poonam Hair Salon | Best Hair Salon in Zadeshwar, Bharuch",
   description:
-    "Discover THE POONAM SALON in Zadeshwar, Bharuch. Explore professional hair cutting, styling, spa, hair treatments and hair color services.",
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    title: "THE POONAM SALON | Professional Hair Salon in Bharuch",
-    description:
-      "Discover THE POONAM SALON in Zadeshwar, Bharuch. Explore professional hair cutting, styling, spa, hair treatments and hair color services.",
-    url: "/",
-    type: "website",
-  },
-};
+    "Looking for the best salon in Bharuch? Visit The Poonam Hair Salon in Zadeshwar for hair cut, hair spa, hair treatment, hair color, and facial services.",
+  path: "/",
+  keywords: [
+    "Hair Salon in Zadeshwar Bharuch",
+    "Rang Complex INOX salon Bharuch",
+  ],
+  ogImageAlt:
+    "The Poonam Hair Salon — Professional Hair Salon in Zadeshwar, Bharuch",
+});
 
 const WHY_ICONS = [Scissors, Sparkles, Heart, ShieldCheck];
 
@@ -46,7 +43,7 @@ export default function HomePage() {
       <section className="relative isolate flex min-h-[70svh] items-center overflow-hidden bg-[#2A0E3C] sm:min-h-[82vh]">
         <Image
           src="/images/hero-salon.jpg"
-          alt="THE POONAM SALON interior in blush cream, white marble, and rose-gold tones"
+          alt="The Poonam Hair Salon interior in Zadeshwar, Bharuch with modern mirrors and comfortable styling chairs"
           fill
           priority
           sizes="100vw"
@@ -80,9 +77,9 @@ export default function HomePage() {
 
             <HeroReveal delay={0.22}>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-[#E6E6FA] sm:text-lg">
-                Visit {SALON_INFO.name} in Zadeshwar, Bharuch for professional
-                haircuts, hair spa, keratin treatments, hair color, cleanups,
-                and facials.
+                Visit {SALON_INFO.name}, a trusted professional hair salon in
+                Zadeshwar, Bharuch for haircuts, hair spa, keratin treatments,
+                hair color, cleanups, and facials.
               </p>
             </HeroReveal>
 
@@ -119,7 +116,7 @@ export default function HomePage() {
               <div className="relative h-full w-full overflow-hidden rounded-t-[128px] rounded-b-2xl sm:rounded-t-[188px]">
                 <Image
                   src="/images/about-salon.jpg"
-                  alt="Elegant blush and rose-gold styling station at THE POONAM SALON"
+                  alt="Clean styling station and mirror at The Poonam Hair Salon in Zadeshwar, Bharuch"
                   fill
                   sizes="(max-width: 1024px) 100vw, 440px"
                   className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
@@ -134,7 +131,7 @@ export default function HomePage() {
                 About Us
               </p>
               <h2 className="mt-3 font-serif text-3xl font-medium leading-tight text-[#5E286D] sm:text-4xl lg:text-[42px]">
-                Professional Hair &amp; Beauty Care in Zadeshwar
+                Professional Hair Salon in Zadeshwar, Bharuch
               </h2>
               <div className="mt-4 h-[1.5px] w-14 bg-[#AE7CAD]" />
               <p className="mt-6 text-base leading-relaxed text-[#4B3359]">
@@ -177,7 +174,9 @@ export default function HomePage() {
                 Our Services
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#4B3359]">
-                Browse our hair care, styling, cleanup, and facial categories.
+                Explore hair cut, hair spa, hair treatments, hair color,
+                cleanups, and facial services in Bharuch across our seven
+                categories.
               </p>
             </div>
           </FadeIn>
@@ -244,7 +243,7 @@ export default function HomePage() {
                   Photo Gallery
                 </p>
                 <h2 className="mt-3 font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl">
-                  Inside THE POONAM SALON
+                  Inside {SALON_INFO.name}
                 </h2>
               </div>
               <p className="text-xs uppercase tracking-[0.18em] text-[#5E286D]">

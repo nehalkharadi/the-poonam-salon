@@ -207,17 +207,17 @@ export function PillarArtwork({ variant = "hair" }) {
   );
 }
 
-export function FounderPortraitFrame({ name = "THE POONAM SALON" }) {
+export function FounderPortraitFrame({ name = "The Poonam Hair Salon" }) {
   return (
     <div className="relative overflow-hidden rounded-t-[180px] rounded-b-2xl border border-[#D2C4E3] bg-gradient-to-b from-[#F6F5FD] to-white p-8 text-center">
-      <div className="mx-auto max-w-[260px] overflow-hidden rounded-2xl border border-[#C69386]/50 bg-[#F6F5FD] shadow-sm">
+      <div className="mx-auto max-w-[260px] overflow-hidden rounded-2xl border border-[#AE7CAD]/50 bg-[#FCF4F2] shadow-sm">
         <img
-          src="/images/poonam-logo.png"
+          src="/images/poonam-logo.svg"
           alt={name}
           className="block h-auto w-full object-contain"
         />
       </div>
-      <p className="mt-6 font-serif text-2xl tracking-[0.14em] text-[#5E286D]">{name}</p>
+      <p className="mt-6 font-serif text-2xl tracking-[0.06em] text-[#5E286D]">{name}</p>
       <p className="mt-1 text-xs uppercase tracking-[0.2em] text-[#AE7CAD]">
         Bharuch No.01 Professional Salon
       </p>

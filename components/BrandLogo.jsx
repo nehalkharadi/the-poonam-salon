@@ -14,7 +14,7 @@ export default function BrandLogo({
   const isHeader = variant === "header";
 
   const sizeClasses = isHeader
-    ? "w-[106px] min-[375px]:w-[120px] sm:w-[144px]"
+    ? "w-[114px] min-[375px]:w-[128px] sm:w-[152px]"
     : size === "lg"
     ? "w-56 sm:w-72"
     : size === "md"
@@ -26,12 +26,12 @@ export default function BrandLogo({
       className={`relative transition-transform duration-300 group-hover:scale-[1.03] ${sizeClasses} ${className}`}
     >
       <Image
-        src="/images/poonam-logo-header.png"
+        src="/images/poonam-logo-header.svg"
         alt={`${SALON_INFO.name} — ${SALON_INFO.tagline}`}
         width={788}
-        height={428}
+        height={438}
         priority={priority}
-        sizes="(max-width: 640px) 118px, 144px"
+        unoptimized
         className="block h-auto w-full object-contain"
       />
     </div>
@@ -40,16 +40,12 @@ export default function BrandLogo({
       className={`relative overflow-hidden rounded-2xl border border-[#AE7CAD]/45 bg-[#FCF4F2] transition-transform duration-300 group-hover:scale-[1.02] ${sizeClasses} ${className}`}
     >
       <Image
-        src="/images/poonam-logo.png"
+        src="/images/poonam-logo.svg"
         alt={`${SALON_INFO.name} — ${SALON_INFO.tagline}`}
         width={1024}
         height={649}
         priority={priority}
-        sizes={
-          size === "lg"
-            ? "(max-width: 640px) 256px, 288px"
-            : "(max-width: 640px) 208px, 240px"
-        }
+        unoptimized
         className="block h-auto w-full object-contain"
       />
     </div>

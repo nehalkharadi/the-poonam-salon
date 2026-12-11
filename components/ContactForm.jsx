@@ -122,7 +122,7 @@ export default function ContactForm() {
         </h3>
         <p className="mt-2.5 text-sm leading-relaxed text-[#4B3359]">
           Your message regarding <strong>{submittedData.subject}</strong> has
-          been received by THE POONAM SALON.
+          been received by The Poonam Hair Salon.
         </p>
 
         <button

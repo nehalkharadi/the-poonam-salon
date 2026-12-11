@@ -20,7 +20,7 @@ export default function Footer() {
         <div className="lg:col-span-5">
           <Link
             href="/"
-            aria-label="THE POONAM SALON — Home"
+            aria-label="The Poonam Hair Salon — Home"
             className="group inline-block"
           >
             <BrandLogo size="md" />

@@ -2,20 +2,23 @@ import { MapPin, Sparkles } from "lucide-react";
 import { FadeIn, HeroReveal } from "@/components/MotionPrimitives";
 import BookingForm from "@/components/BookingForm";
 import { SALON_INFO } from "@/data/salonData";
+import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "Book Appointment",
-  description: `Request an appointment at ${SALON_INFO.name} (${SALON_INFO.tagline}), ${SALON_INFO.address}`,
-  alternates: {
-    canonical: "/book-appointment",
-  },
-  openGraph: {
-    title: `Book Appointment | ${SALON_INFO.name}`,
-    description: `Request your hair cut, spa, treatment, color, or facial appointment at ${SALON_INFO.name}.`,
-    url: "/book-appointment",
-    type: "website",
-  },
-};
+export const metadata = buildPageMetadata({
+  title: "Book Appointment — Hair & Facial Salon in Bharuch",
+  description: `Book an appointment online at ${SALON_INFO.name} in Zadeshwar, Bharuch for hair cuts, hair spa, keratin hair treatments, hair color, cleanups, or facials.`,
+  path: "/book-appointment",
+  keywords: [
+    "Book Salon Appointment Bharuch",
+    "Online Hair Salon Booking Zadeshwar",
+  ],
+  ogImageAlt: "Book Appointment at The Poonam Hair Salon in Zadeshwar, Bharuch",
+});
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "Book Appointment", path: "/book-appointment" },
+]);
 
 export default async function BookAppointmentPage({ searchParams }) {
   const params = await searchParams;
@@ -39,8 +42,9 @@ export default async function BookAppointmentPage({ searchParams }) {
           </HeroReveal>
           <HeroReveal delay={0.18}>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4B3359] sm:text-base">
-              Select your preferred service, date, and time to submit an
-              appointment request to {SALON_INFO.name}.
+              Select your preferred hair cut, hair spa, treatment, cleanup, or
+              facial service along with a date and time to request an
+              appointment at {SALON_INFO.name} in Zadeshwar, Bharuch.
             </p>
           </HeroReveal>
         </div>
@@ -84,6 +88,10 @@ export default async function BookAppointmentPage({ searchParams }) {
           </div>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
     </div>
   );
 }

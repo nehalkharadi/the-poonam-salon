@@ -4,6 +4,12 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Providers from "@/components/Providers";
 import { SALON_INFO } from "@/data/salonData";
+import {
+  DEFAULT_OG_IMAGE,
+  LOCAL_SEO_KEYWORDS,
+  SITE_URL,
+  buildSiteJsonLd,
+} from "@/lib/seo";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -20,55 +26,55 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://thepoonamsalon.vercel.app";
-
 export const metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SALON_INFO.name} | ${SALON_INFO.tagline}`,
+    default: `${SALON_INFO.name} | Professional Hair Salon in Bharuch`,
     template: `%s | ${SALON_INFO.name}`,
   },
   description:
-    "THE POONAM SALON — Bharuch No.01 Professional Salon at G-39, Rang Complex INOX, Zadeshwar, Bharuch, Gujarat, India. Hair Cut & Styling, Hair Massage & Spa, Hair Treatments, and Hair Color & Highlights.",
-  keywords: [
-    "THE POONAM SALON",
-    "Bharuch No.01 Professional Salon",
-    "salon in Zadeshwar Bharuch",
-    "Hair Cut and Styling Bharuch",
-    "Hair Massage and Spa Bharuch",
-    "Hair Treatments Bharuch",
-    "Hair Color and Highlights Bharuch",
-  ],
+    "The Poonam Hair Salon — Bharuch No.01 Professional Salon at G-39, Rang Complex INOX, Zadeshwar, Bharuch. Hair cutting, styling, hair spa, hair treatments, hair color, cleanups, and facials.",
+  keywords: LOCAL_SEO_KEYWORDS,
+  applicationName: SALON_INFO.name,
+  category: "Beauty & Hair Salon",
+  alternates: {
+    canonical: "/",
+  },
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    shortcut: ["/icon.svg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
-    title: `${SALON_INFO.name} | ${SALON_INFO.tagline}`,
+    title: `${SALON_INFO.name} | Professional Hair Salon in Bharuch`,
     description:
-      "Discover Your Beauty, Define Your Style. Visit THE POONAM SALON at G-39, Rang Complex INOX, Zadeshwar, Bharuch.",
+      "Discover Your Beauty, Define Your Style at The Poonam Hair Salon in Zadeshwar, Bharuch — hair cuts, hair spa, hair treatments, color, cleanups, and facials.",
+    url: "/",
     type: "website",
     locale: "en_IN",
     siteName: SALON_INFO.name,
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: SALON_INFO.name,
+    title: `${SALON_INFO.name} | Professional Hair Salon in Bharuch`,
     description: `${SALON_INFO.tagline} — ${SALON_INFO.address}`,
+    images: [DEFAULT_OG_IMAGE.url],
   },
 };
 
 export default function RootLayout({ children }) {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HairSalon",
-    name: SALON_INFO.name,
-    description: SALON_INFO.tagline,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "G-39, Rang Complex INOX, Zadeshwar",
-      addressLocality: "Bharuch",
-      addressRegion: "Gujarat",
-      addressCountry: "IN",
-    },
-  };
+  const jsonLd = buildSiteJsonLd();
 
   return (
     <html lang="en" className={`${cormorant.variable} ${jakarta.variable}`}>

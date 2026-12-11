@@ -3,20 +3,25 @@ import { Calendar, Sparkles } from "lucide-react";
 import { FadeIn, HeroReveal } from "@/components/MotionPrimitives";
 import GalleryShowcase from "@/components/GalleryShowcase";
 import { SALON_INFO } from "@/data/salonData";
+import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "Gallery",
-  description: `Explore salon interior aesthetics, hair styling inspiration, hair color & highlights, and spa care imagery at ${SALON_INFO.name}.`,
-  alternates: {
-    canonical: "/gallery",
-  },
-  openGraph: {
-    title: `Gallery | ${SALON_INFO.name}`,
-    description: `Explore studio ambience, hair styling inspiration, hair color & highlights, and spa care imagery at ${SALON_INFO.name}.`,
-    url: "/gallery",
-    type: "website",
-  },
-};
+export const metadata = buildPageMetadata({
+  title: "Salon Gallery — Hair Styling, Color & Interior in Bharuch",
+  description:
+    "View salon interior photos, hair cut and styling looks, hair color highlights, and hair spa care rooms at The Poonam Hair Salon in Zadeshwar, Bharuch.",
+  path: "/gallery",
+  keywords: [
+    "Hair Styling Gallery Bharuch",
+    "Hair Color & Highlights Bharuch",
+    "The Poonam Hair Salon Photos",
+  ],
+  ogImageAlt: "Gallery of The Poonam Hair Salon in Zadeshwar, Bharuch",
+});
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "Gallery", path: "/gallery" },
+]);
 
 export default function GalleryPage() {
   return (
@@ -39,8 +44,8 @@ export default function GalleryPage() {
 
           <HeroReveal delay={0.2}>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#4B3359] sm:text-lg">
-              Take a look at our salon space, hair styling looks, hair color
-              ideas, and skin care area at {SALON_INFO.name}.
+              Take a look at our Zadeshwar, Bharuch salon space, hair styling
+              looks, hair color ideas, and skin care area at {SALON_INFO.name}.
             </p>
           </HeroReveal>
         </div>
@@ -54,7 +59,7 @@ export default function GalleryPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <div className="rounded-[32px] border border-[#AE7CAD]/60 bg-gradient-to-br from-[#E6E6FA] via-[#F6F5FD] to-white px-6 py-12 text-center shadow-[0_22px_50px_-28px_rgba(42,14,60,0.22)] sm:px-12">
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#5E286D]">
+              <p className="text-xs font-semibold tracking-[0.16em] text-[#5E286D]">
                 {SALON_INFO.name}
               </p>
               <h2 className="mx-auto mt-3 max-w-xl font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl">
@@ -77,6 +82,10 @@ export default function GalleryPage() {
           </FadeIn>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
     </div>
   );
 }

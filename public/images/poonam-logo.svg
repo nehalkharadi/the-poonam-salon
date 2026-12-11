@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 649" fill="none" role="img" aria-label="The Poonam Hair Salon Logo">
+  <!-- Soft Blush-Cream Card with Double Rose-Gold Borders -->
+  <rect x="24" y="24" width="976" height="601" rx="28" fill="#FCF4F2"/>
+  <rect x="24" y="24" width="976" height="601" rx="28" stroke="#C18879" stroke-width="2.5"/>
+  <rect x="36" y="36" width="952" height="577" rx="20" stroke="#C18879" stroke-width="1.25" opacity="0.85"/>
+
+  <!-- "The" -->
+  <text x="488" y="182" text-anchor="middle" fill="#C18879" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" letter-spacing="10">The</text>
+
+  <!-- "P ♀ ♂ nam" -->
+  <text x="196" y="324" text-anchor="middle" fill="#521D3D" font-family="Georgia, 'Times New Roman', serif" font-size="152" font-weight="700">P</text>
+
+  <!-- Female Symbol (Plum) -->
+  <g transform="translate(264, 210)">
+    <circle cx="52" cy="48" r="38" stroke="#521D3D" stroke-width="15"/>
+    <line x1="52" y1="86" x2="52" y2="146" stroke="#521D3D" stroke-width="15" stroke-linecap="round"/>
+    <line x1="25" y1="118" x2="79" y2="118" stroke="#521D3D" stroke-width="15" stroke-linecap="round"/>
+  </g>
+
+  <!-- Male Symbol (Dusty Rose-Gold) -->
+  <g transform="translate(394, 206)">
+    <circle cx="48" cy="64" r="38" stroke="#C18879" stroke-width="15"/>
+    <line x1="75" y1="37" x2="116" y2="-4" stroke="#C18879" stroke-width="15" stroke-linecap="round"/>
+    <path d="M84 -4 H116 V28" stroke="#C18879" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="720" y="324" text-anchor="middle" fill="#521D3D" font-family="Georgia, 'Times New Roman', serif" font-size="144" font-weight="700" letter-spacing="4">nam</text>
+
+  <!-- Divider Lines + Crossed Scissors -->
+  <line x1="186" y1="438" x2="444" y2="438" stroke="#C18879" stroke-width="3"/>
+  <g transform="translate(476, 412)">
+    <line x1="12" y1="42" x2="48" y2="4" stroke="#521D3D" stroke-width="4" stroke-linecap="round"/>
+    <line x1="48" y1="42" x2="12" y2="4" stroke="#521D3D" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="10" cy="48" r="9.5" stroke="#521D3D" stroke-width="3.8"/>
+    <circle cx="50" cy="48" r="9.5" stroke="#521D3D" stroke-width="3.8"/>
+  </g>
+  <line x1="566" y1="438" x2="836" y2="438" stroke="#C18879" stroke-width="3"/>
+
+  <!-- "Hair Salon" -->
+  <text x="512" y="514" text-anchor="middle" fill="#521D3D" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="600" letter-spacing="9">Hair Salon</text>
+
+  <!-- Subtitle -->
+  <text x="512" y="562" text-anchor="middle" fill="#C18879" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="6">Hair  •  Skin  •  Beauty</text>
+</svg>

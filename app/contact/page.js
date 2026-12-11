@@ -4,22 +4,26 @@ import { FadeIn, HeroReveal } from "@/components/MotionPrimitives";
 import ContactForm from "@/components/ContactForm";
 import WhatsAppContactButton from "@/components/WhatsAppContactButton";
 import { SALON_INFO } from "@/data/salonData";
+import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-export const metadata = {
-  title: "Contact",
-  description: `Contact ${SALON_INFO.name} (${SALON_INFO.tagline}) at ${SALON_INFO.address}`,
-  alternates: {
-    canonical: "/contact",
-  },
-  openGraph: {
-    title: `Contact | ${SALON_INFO.name}`,
-    description: `Contact ${SALON_INFO.name} at ${SALON_INFO.address}`,
-    url: "/contact",
-    type: "website",
-  },
-};
+export const metadata = buildPageMetadata({
+  title: "Contact — Salon in Zadeshwar, Bharuch",
+  description: `Contact ${SALON_INFO.name} at ${SALON_INFO.address} Message us on WhatsApp or send a salon inquiry online.`,
+  path: "/contact",
+  keywords: [
+    "Contact The Poonam Hair Salon",
+    "Salon Address Zadeshwar Bharuch",
+    "Rang Complex INOX Zadeshwar Salon",
+  ],
+  ogImageAlt: "Contact The Poonam Hair Salon in Zadeshwar, Bharuch",
+});
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "Contact", path: "/contact" },
+]);
 
 export default function ContactPage() {
   const whatsappNumber =
@@ -99,9 +103,9 @@ export default function ContactPage() {
                     <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#5E286D]">
                       WhatsApp Contact
                     </p>
-                    <h3 className="font-serif text-2xl font-medium text-[#5E286D]">
+                    <h2 className="font-serif text-2xl font-medium text-[#5E286D]">
                       Connect Directly
-                    </h3>
+                    </h2>
                   </div>
                 </div>
 
@@ -140,7 +144,7 @@ export default function ContactPage() {
                 className="pointer-events-none absolute -bottom-14 -left-14 h-52 w-52 rounded-full border border-[#AE7CAD]/30"
               />
 
-              <p className="relative text-xs font-semibold uppercase tracking-[0.22em] text-[#5E286D]">
+              <p className="relative text-xs font-semibold tracking-[0.16em] text-[#5E286D]">
                 {SALON_INFO.name}
               </p>
               <h2 className="relative mx-auto mt-3 max-w-2xl font-serif text-3xl font-medium text-[#5E286D] sm:text-4xl">
@@ -162,6 +166,10 @@ export default function ContactPage() {
           </FadeIn>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
     </div>
   );
 }

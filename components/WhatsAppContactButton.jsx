@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { MessageCircle } from "lucide-react";
 
 const WHATSAPP_PREFILLED_MESSAGE =
-  "Hello THE POONAM SALON, I would like to know more about your salon services.";
+  "Hello The Poonam Hair Salon, I would like to know more about your salon services.";
 
 export default function WhatsAppContactButton({ whatsappNumber = "" }) {
   const sanitizedNumber = String(whatsappNumber || "").replace(/[^\d]/g, "");
