@@ -107,11 +107,8 @@ export default function Footer() {
 
       {/* Bottom Copyright Bar */}
       <div className="border-t border-[#5E286D]/70 bg-[#2A0E3C] px-4 py-5 text-center text-xs tracking-wide text-[#E6E6FA]/80">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-3 gap-y-1.5">
-          <span>{`© 2026 ${SALON_INFO.name}. All Rights Reserved.`}</span>
-          <span aria-hidden="true" className="hidden text-[#AE7CAD]/70 sm:inline">
-            |
-          </span>
+        <p className="mx-auto max-w-7xl leading-relaxed">
+          {`© 2026 ${SALON_INFO.name}. All Rights Reserved.`}{" "}
           <span className="text-[#D2C4E3]/90">
             Designed &amp; Developed by{" "}
             <a
@@ -123,7 +120,7 @@ export default function Footer() {
               NK Technologies
             </a>
           </span>
-        </div>
+        </p>
       </div>
     </footer>
   );
