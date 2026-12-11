@@ -7,6 +7,10 @@ export const SALON_INFO = {
   name: "The Poonam Hair Salon",
   tagline: "Bharuch No.01 Professional Salon",
   address: "G-39, Rang Complex INOX, Zadeshwar, Bharuch, Gujarat, India.",
+  phoneDisplay: "+91 884 967 4173",
+  phoneHref: "tel:+918849674173",
+  whatsappNumber: "918849674173",
+  whatsappUrl: "https://wa.me/918849674173",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=G-39+Rang+Complex+INOX+Zadeshwar+Bharuch+Gujarat+India",
 };

@@ -12,9 +12,15 @@ import {
   Clock,
   Home,
   Loader2,
+  Phone,
   Sparkles,
 } from "lucide-react";
-import { ALL_SERVICES, SERVICE_CATEGORIES } from "@/data/salonData";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
+import { ALL_SERVICES, SALON_INFO, SERVICE_CATEGORIES } from "@/data/salonData";
+import {
+  buildWhatsAppChatUrl,
+  formatCustomerWhatsAppBookingMessage,
+} from "@/lib/whatsappUrl";
 
 const STEPS = [
   { number: 1, label: "Service" },
@@ -212,6 +218,8 @@ export default function BookingForm({ initialServiceId = "" }) {
   if (submitState === "success" && bookingResult?.booking) {
     const saved = bookingResult.booking;
     const whatsapp = bookingResult.whatsapp;
+    const whatsappMessage = formatCustomerWhatsAppBookingMessage(saved);
+    const whatsappBookingUrl = buildWhatsAppChatUrl(whatsappMessage);
 
     return (
       <motion.div
@@ -236,7 +244,8 @@ export default function BookingForm({ initialServiceId = "" }) {
           Your appointment request has been received!
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-[#4B3359] sm:text-base">
-          Your appointment is pending confirmation from the salon.
+          Your booking request has been saved in our system and is pending
+          confirmation from {SALON_INFO.name}.
         </p>
 
         <dl className="mt-7 grid gap-4 rounded-2xl border border-[#D2C4E3] bg-[#F6F5FD] p-5 text-sm sm:grid-cols-2">
@@ -298,13 +307,71 @@ export default function BookingForm({ initialServiceId = "" }) {
               {saved.appointmentDate} at {saved.appointmentTime}
             </dd>
           </div>
+          {saved.additionalMessage && (
+            <div className="sm:col-span-2">
+              <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6B4E7A]">
+                Additional Message
+              </dt>
+              <dd className="mt-1 text-[#4B3359]">
+                {saved.additionalMessage}
+              </dd>
+            </div>
+          )}
         </dl>
 
-        {whatsapp && (
-          <p className="mt-4 rounded-xl border border-[#D2C4E3] bg-[#F6F5FD] px-4 py-3 text-xs text-[#4B3359]">
-            Notification status: {whatsapp.message}
+        {/* Send Saved Booking Details via WhatsApp + Salon Contact */}
+        <div className="mt-6 rounded-2xl border border-[#25D366]/45 bg-[#F6F5FD] p-5">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#1E6F3D]">
+                WhatsApp Confirmation
+              </p>
+              <p className="mt-1 text-sm leading-relaxed text-[#4B3359]">
+                {whatsapp?.sent
+                  ? `Our salon team has been notified automatically. You can also message your saved details directly on WhatsApp at `
+                  : `Send your saved booking details to our salon WhatsApp at `}
+                <a
+                  href={SALON_INFO.phoneHref}
+                  className="font-semibold text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4"
+                >
+                  {SALON_INFO.phoneDisplay}
+                </a>{" "}
+                so you can review and send right away.
+              </p>
+            </div>
+
+            <a
+              href={whatsappBookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-full shrink-0 items-center justify-center gap-2.5 rounded-full bg-[#25D366] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] text-white shadow-sm transition hover:bg-[#1E9E4F] sm:w-auto"
+            >
+              <WhatsAppIcon className="h-4 w-4 text-white" />
+              Send Booking Details on WhatsApp
+            </a>
+          </div>
+
+          <p className="mt-3 text-xs text-[#6B4E7A]">
+            {whatsapp?.sent
+              ? `Auto-notification status: ${whatsapp.message} Opening WhatsApp is optional and will not duplicate your booking.`
+              : `Your appointment request is already saved (${saved.bookingStatus}) even if you do not open WhatsApp.${
+                  whatsapp?.status === "failed"
+                    ? ` (${whatsapp.message})`
+                    : ""
+                }`}
           </p>
-        )}
+        </div>
+
+        <div className="mt-4 flex flex-wrap items-center gap-2 text-xs text-[#4B3359]">
+          <Phone className="h-3.5 w-3.5 text-[#5E286D]" />
+          <span>Need quick assistance? Call {SALON_INFO.name}:</span>
+          <a
+            href={SALON_INFO.phoneHref}
+            className="font-semibold text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4"
+          >
+            {SALON_INFO.phoneDisplay}
+          </a>
+        </div>
 
         <div className="mt-7 flex flex-wrap items-center gap-4">
           <Link

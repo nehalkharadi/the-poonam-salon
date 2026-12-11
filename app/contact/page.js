@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Calendar, MapPin, MessageCircle, Sparkles } from "lucide-react";
+import { Calendar, MapPin, Phone, Sparkles } from "lucide-react";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { FadeIn, HeroReveal } from "@/components/MotionPrimitives";
 import ContactForm from "@/components/ContactForm";
 import WhatsAppContactButton from "@/components/WhatsAppContactButton";
@@ -29,7 +30,7 @@ export default function ContactPage() {
   const whatsappNumber =
     process.env.NEXT_PUBLIC_WHATSAPP_BUSINESS_NUMBER ||
     process.env.WHATSAPP_BUSINESS_NUMBER ||
-    "";
+    SALON_INFO.whatsappNumber;
 
   return (
     <div className="bg-white text-[#2A0E3C]">
@@ -77,17 +78,36 @@ export default function ContactPage() {
 
                 <div className="mt-6 h-[1px] w-14 bg-[#AE7CAD]" />
 
-                <div className="mt-6 flex items-start gap-3.5">
-                  <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-[#D2C4E3] bg-white text-[#5E286D]">
-                    <MapPin className="h-5 w-5" />
-                  </span>
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#6B4E7A]">
-                      Address
-                    </p>
-                    <p className="mt-1.5 text-base leading-relaxed text-[#2A0E3C]">
-                      {SALON_INFO.address}
-                    </p>
+                <div className="mt-6 space-y-5">
+                  <div className="flex items-start gap-3.5">
+                    <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-[#D2C4E3] bg-white text-[#5E286D]">
+                      <MapPin className="h-5 w-5" />
+                    </span>
+                    <div>
+                      <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#6B4E7A]">
+                        Address
+                      </p>
+                      <p className="mt-1.5 text-base leading-relaxed text-[#2A0E3C]">
+                        {SALON_INFO.address}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3.5 border-t border-[#D2C4E3]/70 pt-5">
+                    <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-[#D2C4E3] bg-white text-[#5E286D]">
+                      <Phone className="h-5 w-5" />
+                    </span>
+                    <div>
+                      <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#6B4E7A]">
+                        Phone / WhatsApp
+                      </p>
+                      <a
+                        href={SALON_INFO.phoneHref}
+                        className="mt-1.5 inline-block text-base font-semibold text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4 transition hover:text-[#2A0E3C]"
+                      >
+                        {SALON_INFO.phoneDisplay}
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -96,8 +116,8 @@ export default function ContactPage() {
             <FadeIn delay={0.08}>
               <div className="rounded-3xl border border-[#D2C4E3] bg-white p-7 shadow-[0_14px_34px_-24px_rgba(42,14,60,0.18)] sm:p-8">
                 <div className="flex items-center gap-3">
-                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-[#E6E6FA] text-[#5E286D]">
-                    <MessageCircle className="h-5 w-5" />
+                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-[#25D366]/15 text-[#1E6F3D]">
+                    <WhatsAppIcon className="h-5 w-5" />
                   </span>
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#5E286D]">
@@ -110,12 +130,25 @@ export default function ContactPage() {
                 </div>
 
                 <p className="mt-4 text-sm leading-relaxed text-[#4B3359]">
-                  Message {SALON_INFO.name} directly on WhatsApp to ask about
-                  services or pricing.
+                  Message {SALON_INFO.name} directly on WhatsApp at{" "}
+                  <a
+                    href={SALON_INFO.phoneHref}
+                    className="font-semibold text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4"
+                  >
+                    {SALON_INFO.phoneDisplay}
+                  </a>{" "}
+                  to ask about services or pricing.
                 </p>
 
-                <div className="mt-6">
+                <div className="mt-6 flex flex-wrap items-center gap-3">
                   <WhatsAppContactButton whatsappNumber={whatsappNumber} />
+                  <a
+                    href={SALON_INFO.phoneHref}
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#5E286D] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#5E286D] transition hover:bg-[#5E286D] hover:text-white sm:w-auto"
+                  >
+                    <Phone className="h-4 w-4" />
+                    Call Salon
+                  </a>
                 </div>
               </div>
             </FadeIn>

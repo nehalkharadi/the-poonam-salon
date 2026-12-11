@@ -1,7 +1,9 @@
 import Link from "next/link";
-import { MapPin, ArrowUpRight } from "lucide-react";
+import { MapPin, ArrowUpRight, Phone } from "lucide-react";
 import { SALON_INFO } from "@/data/salonData";
 import BrandLogo from "@/components/BrandLogo";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
+import { buildWhatsAppChatUrl } from "@/lib/whatsappUrl";
 
 const FOOTER_LINKS = [
   { href: "/", label: "Home" },
@@ -13,6 +15,8 @@ const FOOTER_LINKS = [
 ];
 
 export default function Footer() {
+  const whatsappUrl = buildWhatsAppChatUrl();
+
   return (
     <footer className="border-t border-[#AE7CAD]/45 bg-gradient-to-b from-[#2A0E3C] via-[#3A164F] to-[#2A0E3C] text-[#E6E6FA]">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-12 lg:px-8">
@@ -58,18 +62,45 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Confirmed Salon Address */}
+        {/* Confirmed Salon Address & Official Contact */}
         <div className="lg:col-span-4">
           <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#AE7CAD]">
-            Salon Address
+            Salon Address &amp; Contact
           </h2>
-          <div className="mt-4 rounded-2xl border border-[#AE7CAD]/45 bg-[#5E286D]/50 p-5 shadow-xs">
+          <div className="mt-4 space-y-4 rounded-2xl border border-[#AE7CAD]/45 bg-[#5E286D]/50 p-5 shadow-xs">
             <div className="flex items-start gap-3 text-sm text-[#E6E6FA]">
               <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#E6E6FA] text-[#2A0E3C]">
                 <MapPin className="h-4 w-4" />
               </span>
               <p className="leading-relaxed">{SALON_INFO.address}</p>
             </div>
+
+            <div className="flex items-center gap-3 border-t border-[#AE7CAD]/30 pt-4 text-sm text-[#E6E6FA]">
+              <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#E6E6FA] text-[#2A0E3C]">
+                <Phone className="h-4 w-4" />
+              </span>
+              <div>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#D2C4E3]">
+                  Phone / WhatsApp
+                </p>
+                <a
+                  href={SALON_INFO.phoneHref}
+                  className="mt-0.5 inline-block font-semibold text-white transition hover:text-[#E6E6FA] hover:underline"
+                >
+                  {SALON_INFO.phoneDisplay}
+                </a>
+              </div>
+            </div>
+
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-white shadow-xs transition hover:bg-[#1E9E4F]"
+            >
+              <WhatsAppIcon className="h-4 w-4" />
+              Chat on WhatsApp
+            </a>
           </div>
         </div>
       </div>

@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Providers from "@/components/Providers";
+import FloatingWhatsAppButton from "@/components/FloatingWhatsAppButton";
 import { SALON_INFO } from "@/data/salonData";
 import {
   DEFAULT_OG_IMAGE,
@@ -83,6 +84,7 @@ export default function RootLayout({ children }) {
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
+          <FloatingWhatsAppButton />
         </Providers>
         <script
           type="application/ld+json"

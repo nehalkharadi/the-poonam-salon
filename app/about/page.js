@@ -264,6 +264,15 @@ export default function AboutPage() {
                   <p className="mt-1 font-serif text-xl text-[#5E286D]">
                     {SALON_INFO.address}
                   </p>
+                  <p className="mt-2 text-sm text-[#4B3359]">
+                    Phone / WhatsApp:{" "}
+                    <a
+                      href={SALON_INFO.phoneHref}
+                      className="font-semibold text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4 hover:text-[#2A0E3C]"
+                    >
+                      {SALON_INFO.phoneDisplay}
+                    </a>
+                  </p>
                 </div>
               </div>
 

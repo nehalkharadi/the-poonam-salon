@@ -4,11 +4,14 @@ import {
   ArrowRight,
   Calendar,
   MapPin,
+  Phone,
   Sparkles,
   Heart,
   Scissors,
   ShieldCheck,
 } from "lucide-react";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
+import { buildWhatsAppChatUrl } from "@/lib/whatsappUrl";
 import {
   FadeIn,
   HeroReveal,
@@ -313,35 +316,65 @@ export default function HomePage() {
               <div className="mt-4 h-[1.5px] w-14 bg-[#AE7CAD]" />
 
               <div className="mt-7 rounded-3xl border border-[#D2C4E3] bg-white p-6 sm:p-8">
-                <div className="flex items-start gap-4">
-                  <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#E6E6FA] text-[#5E286D]">
-                    <MapPin className="h-5 w-5" />
-                  </span>
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#5E286D]">
-                      Confirmed Salon Address
-                    </p>
-                    <p className="mt-2 font-serif text-xl leading-snug text-[#5E286D]">
-                      {SALON_INFO.address}
-                    </p>
-                    <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                      <a
-                        href={SALON_INFO.mapsUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#5E286D] px-6 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#F6F5FD] transition hover:bg-[#2A0E3C] sm:w-auto"
-                      >
-                        Open in Google Maps
-                        <ArrowRight className="h-3.5 w-3.5 text-[#D2C4E3]" />
-                      </a>
-                      <Link
-                        href="/book-appointment"
-                        className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#5E286D] px-6 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#5E286D] transition hover:bg-[#5E286D] hover:text-[#F6F5FD] sm:w-auto"
-                      >
-                        Book Appointment
-                      </Link>
+                <div className="space-y-5">
+                  <div className="flex items-start gap-4">
+                    <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#E6E6FA] text-[#5E286D]">
+                      <MapPin className="h-5 w-5" />
+                    </span>
+                    <div>
+                      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#5E286D]">
+                        Confirmed Salon Address
+                      </p>
+                      <p className="mt-2 font-serif text-xl leading-snug text-[#5E286D]">
+                        {SALON_INFO.address}
+                      </p>
                     </div>
                   </div>
+
+                  <div className="flex items-start gap-4 border-t border-[#E6E6FA] pt-5">
+                    <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#E6E6FA] text-[#5E286D]">
+                      <Phone className="h-5 w-5" />
+                    </span>
+                    <div>
+                      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#5E286D]">
+                        Phone / WhatsApp
+                      </p>
+                      <a
+                        href={SALON_INFO.phoneHref}
+                        className="mt-1 inline-block font-serif text-xl font-medium text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4 transition hover:text-[#2A0E3C]"
+                      >
+                        {SALON_INFO.phoneDisplay}
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                  <a
+                    href={buildWhatsAppChatUrl()}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-white shadow-xs transition hover:bg-[#1E9E4F] sm:w-auto"
+                  >
+                    <WhatsAppIcon className="h-4 w-4" />
+                    Chat on WhatsApp
+                  </a>
+                  <a
+                    href={SALON_INFO.phoneHref}
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#5E286D] px-6 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#F6F5FD] transition hover:bg-[#2A0E3C] sm:w-auto"
+                  >
+                    <Phone className="h-3.5 w-3.5 text-[#D2C4E3]" />
+                    Call Salon
+                  </a>
+                  <a
+                    href={SALON_INFO.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#5E286D] px-6 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#5E286D] transition hover:bg-[#5E286D] hover:text-[#F6F5FD] sm:w-auto"
+                  >
+                    Open in Google Maps
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </a>
                 </div>
               </div>
             </FadeIn>
@@ -371,15 +404,31 @@ export default function HomePage() {
                   <p className="mx-auto mt-4 max-w-sm text-sm leading-relaxed text-[#4B3359]">
                     {SALON_INFO.address}
                   </p>
-                  <a
-                    href={SALON_INFO.mapsUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4 hover:text-[#5E286D]"
-                  >
-                    Get Directions via Google Maps
-                    <ArrowRight className="h-3.5 w-3.5" />
-                  </a>
+                  <p className="mt-2.5 text-sm font-semibold text-[#5E286D]">
+                    <a
+                      href={SALON_INFO.phoneHref}
+                      className="underline decoration-[#AE7CAD] underline-offset-4 hover:text-[#2A0E3C]"
+                    >
+                      {SALON_INFO.phoneDisplay}
+                    </a>
+                  </p>
+                  <div className="mt-5 flex flex-wrap items-center justify-center gap-4">
+                    <Link
+                      href="/book-appointment"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-[#5E286D] px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.15em] text-[#F6F5FD] transition hover:bg-[#2A0E3C]"
+                    >
+                      Book Appointment
+                    </Link>
+                    <a
+                      href={SALON_INFO.mapsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4 hover:text-[#2A0E3C]"
+                    >
+                      Get Directions
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </a>
+                  </div>
                 </div>
               </div>
             </FadeIn>

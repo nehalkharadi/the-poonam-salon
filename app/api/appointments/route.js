@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { ALL_SERVICES } from "@/data/salonData";
+import { ALL_SERVICES, SALON_INFO } from "@/data/salonData";
 import { getSupabaseAdmin } from "@/lib/supabase";
 import { sendWhatsAppOwnerNotification } from "@/lib/whatsapp";
 
@@ -50,7 +50,7 @@ export async function GET() {
   const whatsappConfigured = Boolean(
     process.env.WHATSAPP_ACCESS_TOKEN &&
       process.env.WHATSAPP_PHONE_NUMBER_ID &&
-      process.env.WHATSAPP_BUSINESS_NUMBER
+      (process.env.WHATSAPP_BUSINESS_NUMBER || SALON_INFO.whatsappNumber)
   );
 
   return NextResponse.json({

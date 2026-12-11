@@ -1,7 +1,9 @@
-import { MapPin, Sparkles } from "lucide-react";
+import { MapPin, Phone, Sparkles } from "lucide-react";
 import { FadeIn, HeroReveal } from "@/components/MotionPrimitives";
 import BookingForm from "@/components/BookingForm";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { SALON_INFO } from "@/data/salonData";
+import { buildWhatsAppChatUrl } from "@/lib/whatsappUrl";
 import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 
 export const metadata = buildPageMetadata({
@@ -65,14 +67,36 @@ export default async function BookAppointmentPage({ searchParams }) {
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#5E286D]" />
                   <p className="leading-relaxed">{SALON_INFO.address}</p>
                 </div>
-                <a
-                  href={SALON_INFO.mapsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-5 inline-block text-xs font-semibold uppercase tracking-[0.15em] text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4 hover:text-[#5E286D]"
-                >
-                  Open in Google Maps
-                </a>
+                <div className="mt-3.5 flex items-center gap-3 text-sm text-[#4B3359]">
+                  <Phone className="h-4 w-4 shrink-0 text-[#5E286D]" />
+                  <a
+                    href={SALON_INFO.phoneHref}
+                    className="font-semibold text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4 hover:text-[#2A0E3C]"
+                  >
+                    {SALON_INFO.phoneDisplay}
+                  </a>
+                </div>
+                <div className="mt-5 flex flex-wrap items-center gap-3">
+                  <a
+                    href={buildWhatsAppChatUrl(
+                      "Hello The Poonam Hair Salon, I would like to book an appointment."
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-white shadow-xs transition hover:bg-[#1E9E4F]"
+                  >
+                    <WhatsAppIcon className="h-3.5 w-3.5" />
+                    WhatsApp
+                  </a>
+                  <a
+                    href={SALON_INFO.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block text-xs font-semibold uppercase tracking-[0.15em] text-[#5E286D] underline decoration-[#AE7CAD] underline-offset-4 hover:text-[#2A0E3C]"
+                  >
+                    Open in Google Maps
+                  </a>
+                </div>
 
                 <div className="mt-6 border-t border-[#D2C4E3] pt-5 text-xs leading-relaxed text-[#4B3359]">
                   Submitted dates and times are treated as appointment requests
